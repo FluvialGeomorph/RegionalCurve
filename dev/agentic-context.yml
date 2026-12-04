@@ -1,0 +1,29 @@
+schema_version: 1
+standard_version: "0.1"
+installed_by: reproducibleai
+package_version: "2026.9.4"
+hash_algorithm: md5
+profiles:
+  - base
+  - r-package
+seeded_files:
+  "AGENTS.md": "b004d9e02b730586746887bb1e773ce7"
+  "dev/README.md": "e102e752dc5bb57bf3b61a3230462f67"
+  "dev/architecture/README.md": "5bf765ea773238a33b3db3cf92a52334"
+  "dev/checkpoints/README.md": "7d5b05014d2a46a4a50ad6df266e337f"
+  "dev/checkpoints/archive/README.md": "3f58cb402247d1fb008e0ade6a7f7659"
+  "dev/checkpoints/current/README.md": "2e322e83d02b066d92f760d6c9088d40"
+  "dev/checkpoints/template.md": "1e73b38ef233944c99d2da1a10fa51ee"
+  "dev/decisions/README.md": "ff9bce79129ec9bfa5cdbcfde36006ef"
+  "dev/decisions/template.md": "ca9d4ec9305cb585fc48e8a94b51a93a"
+  "dev/features/README.md": "0ed920b8465e094e2481d213cbdd7403"
+  "dev/goals/README.md": "ce7faaf5c9bb426c22e7b5fdf51b96ca"
+  "dev/governance/README.md": "db10831a2b7f534cc2d6b83cdaf96f6c"
+  "dev/governance/artifact-lifecycle.md": "7c232715eefd8c0a42da9d60c06a8fea"
+  "dev/schemas/README.md": "555f85fbdd17e05142d313570f8028eb"
+  "dev/schemas/checkpoint.md": "9989b8fedb2486d4ba981ce627238cdf"
+  "dev/scripts/README.md": "267e1e848ed0a297475b7fe331949262"
+  "dev/workflows/README.md": "9701a294addbceaf7da420d1a67b4269"
+  "dev/workflows/complete-development-task.md": "ef9f3675495e49c6edf0ef55728c8537"
+  "dev/workflows/conversational-onboarding.md": "8a3614a4f8fbbfdc77d3d113d772e36f"
+  "dev/workflows/r-package-development.md": "f74db71f363db6655fd4d0abf7b082e6"
