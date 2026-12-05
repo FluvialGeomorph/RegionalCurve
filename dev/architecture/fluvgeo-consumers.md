@@ -1,8 +1,9 @@
 # How fluvgeo uses RegionalCurve
 
-Status: Observed application context, reviewed 2026-12-04. Proposed compatibility
-requirements below require review; observed behavior is not proof of scientific
-correctness. Governing purpose: [project purpose](../goals/project-purpose.md).
+Status: Application context and compatibility requirements accepted by the
+maintainer on 2026-12-04. Observed behavior is not proof of scientific correctness;
+recorded gaps remain unresolved. Governing purpose:
+[project purpose](../goals/project-purpose.md).
 
 ## Review boundary
 
@@ -21,7 +22,7 @@ See [range-warning evidence](../features/drainage-area-limits.md) for those prob
 
 All paths in this table are relative to the sibling `fluvgeo` repository.
 
-| Application | Evidence | What RegionalCurve documentation must explain (proposal) |
+| Application | Evidence | What RegionalCurve documentation must explain |
 | --- | --- | --- |
 | Compare terrain-derived and regional dimensions | `R/xs_regional_metrics.R` calls RHG for area, width, depth, and discharge; `R/xs_dimensions.R` repeats across streams, regions, cross sections, and candidate bankfull elevations. | Ordered numeric values, dimension availability, units, and region identity are integration contracts. A regional prediction does not measure the local cross section. |
 | Assess candidate bankfull elevations | `R/build_gof_stats.R`, `R/gof_graph.R`, and `inst/reports/estimate_bankfull_report.Rmd` compare terrain-derived dimensions with regional estimates using RMSE/MAE across candidate elevations. | Local agreement with a regional estimate is distinct from the original study's regression fit and does not independently validate bankfull stage. |
@@ -76,7 +77,7 @@ package or declarations that all affected calculations are wrong.
   extrapolation policy requires consumer-visible diagnostic retention and
   production report/export verification, not merely a new warning in RHG.
 
-## Proposed compatibility requirements
+## Accepted compatibility requirements
 
 Keep existing names, units, vector ordering, missing-dimension behavior, and
 numeric return shapes stable unless an explicit reviewed migration changes them.
@@ -94,3 +95,25 @@ fluvgeo owns terrain geometry, local comparison statistics, bankfull sensitivity
 stream-power methods, and application reports. This ownership interpretation
 follows the maintainer's convenience-package scope and observed dependency;
 material movement of responsibilities requires review.
+
+## Accepted concrete compatibility evidence for release
+
+Status: Verification requirements accepted by the maintainer on 2026-12-04.
+These elaborate compatibility and production report/export requirements; they
+are not completed checks or permission to alter fluvgeo in this documentation task.
+
+| Change/use | Required evidence |
+| --- | --- |
+| Add IDs/metadata columns | Existing regional_curve columns retain names, types, meanings, and lookup values. RHG numeric results, length, and order remain compatible. Inspect positional/column-count consumers before adding fields. |
+| Region lookup and polygons | The same curve IDs selected by text and by an intersecting query evaluate identically for the same inputs. Optional geometry does not become a prerequisite for nonspatial fluvgeo calls. |
+| xs_regional_metrics / xs_dimensions | Compare area, width, depth, and discharge outputs for a small pinned fixture across multiple curves, input orders, and candidate bankfull elevations. Include a study lacking discharge. |
+| build_gof_stats and reach plots | Existing table structure and dimension/source interpretation survive. Missing equations remain distinguishable; do not change source R-squared to match local RMSE/MAE. |
+| stream_power regional discharge | Check effective xs_dims$drainage_area inputs, numeric discharge shape, and downstream output fields. Keep any separate unit correction under a reviewed fluvgeo change. |
+| Extrapolation diagnostics | Verify unchanged calculations plus retained diagnostic with ordinary warnings, suppressed report warnings, and a supported calling handler under warn=2. Repeated calls must not lose affected relationships. |
+| Production delivery | Exercise representative report rendering and the actual toolbox CSV/export path against recorded package versions before releasing the warning feature. A small knitr snippet alone does not qualify the complete path. |
+
+Record versions and source/fixture identity with verification. Assess numerical
+agreement using source precision and established tolerances; a scientifically
+reviewed coefficient correction may legitimately change a baseline and needs
+release notes. Maintain a short concrete list of unresolved failures in the
+owning requirement until resolved. Avoid a new compatibility-testing framework.

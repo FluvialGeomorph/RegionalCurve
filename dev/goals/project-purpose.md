@@ -1,9 +1,11 @@
 # RegionalCurve purpose and requirements
 
-Status: Working specification. Purpose, users, and responsibility boundaries below
-record explicit maintainer statements from 2026-12-04. Detailed requirements and
-acceptance examples remain drafts for review; this is not a complete, accepted
-implementation baseline.
+Status: Documentation developed through the preceding review was approved by
+the maintainer on 2026-12-04. Its requirements, safeguards, and acceptance examples
+are the accepted baseline within their stated scope. Open questions remain open;
+approval does not establish implementation conformance or authorize feature work.
+The subsequent defaults and data-package recommendations were also accepted on
+2026-12-04. New drafts explicitly marked proposed remain pending review.
 
 ## Confirmed direction
 
@@ -24,8 +26,9 @@ This is a convenience compilation of widely available public findings with simpl
 retrieval/application functions, not a novel scientific method or model-development
 project. Preserve the established scientific meanings rather than inventing them.
 Comprehensive compilation is the goal. Published regional-curve studies are
-eligible regardless of geography. Publication-type criteria and a method for
-assessing completeness remain unresolved.
+eligible regardless of geography under the
+[accepted publication criteria](../features/curve-compilation.md#publication-eligibility).
+A method for assessing coverage completeness remains to be developed.
 
 The project began by compiling commonly referenced CONUS regional curves in the
 fluvial geomorphic literature. As an internally developed USACE project, its
@@ -37,10 +40,17 @@ that the current database is globally comprehensive.
 [`fluvgeo`](https://github.com/FluvialGeomorph/fluvgeo) as a module of the
 FluvialGeomorph project. This relationship is part of its intended purpose.
 The [fluvgeo application review](../architecture/fluvgeo-consumers.md) records
-observed consumers and proposed compatibility requirements; the detailed contract
-still needs review.
+observed consumers and accepted compatibility requirements; unspecified interface
+details still need review.
 
 ## Existing capabilities as evidence
+
+RegionalCurve has been an R package from its beginning. The current effort
+formalizes and maintains its requirements, rather than introducing R packaging.
+The maintainer identifies evolving rOpenSci guidance and the canonical
+palmerpenguins/gapminder examples as continuing references for good practice.
+Apply relevant improvements through the existing R development workflow and
+review material changes; external guidance does not silently amend this spec.
 
 The following describes documented or inspected implementation, not an accepted
 requirement to preserve every current behavior:
@@ -104,6 +114,9 @@ clearly documented. See
 [region geometry and spatial retrieval](../features/region-geometry.md) for the
 owning requirements and unresolved criteria for defensibility.
 Spatial lookup must return all matching curves for user comparison and selection.
+Regions are represented only by polygons. A submitted point is a query for
+intersecting regions, never a stored representation of a region. Lookup must
+support retrieving the distinct matched regions as well as their curves.
 
 Accepted future enhancement: Calculate outside a study's drainage area range
 with an extrapolation warning, allow automated consumers to record the diagnostic
@@ -112,22 +125,31 @@ verification before release. See
 [drainage area limits and downstream outputs](../features/drainage-area-limits.md)
 for the observed baseline, targeted warning probes, and implementation requirements.
 
-Unresolved: Publication-type and other inclusion criteria, representation of
-unavailable metadata, and the intended limits of calculation and visualization
-capabilities. Spatial data sources, criteria and review for defensible
-approximations, uncertainty representation, and retrieval behavior also remain
-to be specified.
+Accepted defaults now cover publication types, equation support, relationship
+identity, invalid inputs, typed missing values, and simple release-based table
+access. The additive metadata contract and spatial defaults are also accepted.
+The polygon-table layout, lookup/accessor API, diagnostic policy, and concrete
+fluvgeo verification requirements are also accepted, including calculation/filter
+signatures, exact warning fields, and release-readiness details. The new
+[comparison-plot requirements](../features/curve-comparison.md) remain a draft.
+Particular GIS assets/storage and source-backed fixtures are selected when their
+implementation increment is prepared; they do not require a larger framework.
 
 ## Scientific and compatibility requirements to develop
 
 | Owning document | Authority and remaining review |
 | --- | --- |
-| [Study provenance](../features/study-provenance.md) | Confirmed required attributes and missing-metadata policy; detailed representation and interfaces remain draft. |
-| [Curve compilation and retrieval](../features/curve-compilation.md) | Confirmed convenience-package scope, with proposed extraction, equation, unit, API, documentation, and reproducibility requirements. |
-| [Drainage area limits](../features/drainage-area-limits.md) | Accepted future calculation/diagnostic policy and production verification requirement; implementation and diagnostic interfaces remain future work. |
-| [Region geometry](../features/region-geometry.md) | Confirmed future polygon capability, defensible approximations with documented sources/uncertainty, and all-matches lookup; matching rules and schema remain unresolved. |
+| [Study provenance](../features/study-provenance.md) | Accepted information requirements and acceptance examples; unspecified representation and interfaces remain open. |
+| [Curve compilation and retrieval](../features/curve-compilation.md) | Accepted compilation requirements, publication/equation/input defaults, identifiers, and data-package recommendations. |
+| [Drainage area limits](../features/drainage-area-limits.md) | Accepted calculation/diagnostic policy, exact condition fields, and production verification. |
+| [Region geometry](../features/region-geometry.md) | Accepted polygon-only regions, approximation evidence/review, point and study-area queries, and inclusive all-matches lookup. |
 | [Domain guidance](../architecture/regional-curve-domain.md) | Established scientific context, algebra, and source references; not a validation of individual records. |
-| [fluvgeo application review](../architecture/fluvgeo-consumers.md) | Observed use and unresolved semantic/unit findings; proposed compatibility requirements. |
+| [fluvgeo application review](../architecture/fluvgeo-consumers.md) | Observed use, accepted compatibility/verification matrix, and unresolved semantic/unit findings. |
+| [Data-package patterns](../architecture/data-package-patterns.md) | Accepted review and recommendations; rOpenSci, palmerpenguins, and gapminder remain examples to follow. |
+| [Minimal metadata contract](../schemas/curve-metadata.md) | Accepted additive fields, missing values, source/range validation, and metadata filter semantics. |
+| [Polygon-region contract](../schemas/region-polygons.md) | Accepted field layout, multipart polygon representation, and regional_lookup/regional_regions API. |
+| [Calculation and selection](../schemas/calculation-interface.md) | Accepted named metadata filters and direct numeric relationship-ID evaluator. |
+| [Curve comparisons](../features/curve-comparison.md) | New draft plot extents, unavailable relationships, explicit display intervals, and source interpretation. |
 
 Follow [curve curation](../workflows/curate-regional-curves.md) for source-based
 additions/corrections under accepted requirements. Do not duplicate those owners
@@ -135,13 +157,23 @@ in a separate requirements catalog.
 
 ## Acceptance criteria and implementation alignment
 
-The feature documents contain emerging acceptance examples. The extrapolation
-policy includes an accepted production report/export verification requirement.
-Concrete source-backed fixtures, numerical tolerances, detailed interfaces, and
-most feature acceptance criteria remain to be reviewed.
+The feature documents contain accepted examples of successful behavior within their defined
+scope. The extrapolation policy includes the production report/export
+verification requirement. Concrete source-backed fixtures, numerical tolerances,
+and unspecified implementation details remain to be resolved. Comparison-plot
+requirements contain new examples awaiting review. The calculation, condition,
+release-readiness, polygon/API, and consumer verification requirements are accepted.
 
-The high-level intent above records the maintainer's explicit answers; the
-detailed written requirements and acceptance examples still need review.
-Implementation conformance has not been assessed against that emerging spec.
+The remaining implementation choices are bounded: select real source/GIS assets
+and their CRS/distribution when spatial support is prepared; establish small
+source-backed fixtures and justified tolerances; reconcile the recorded legacy
+data/help and fluvgeo semantic/unit gaps; and demonstrate the accepted checks.
+These are not reasons to add further architectural layers or endlessly redraft
+settled product requirements. Bring back only material new scientific/API choices
+for review.
+
+The maintainer's approval accepts the documentation developed so far; it does
+not resolve choices that those documents explicitly leave open. Implementation
+conformance has not been established against this baseline.
 Existing behavior must not be treated as correct solely because a test preserves
 it. Record specific mismatches in the owning requirement as review progresses.

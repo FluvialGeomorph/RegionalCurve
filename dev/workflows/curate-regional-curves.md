@@ -1,5 +1,12 @@
 # Curate a published regional curve
 
+Status: Procedure and linked package defaults accepted by the maintainer on
+2026-12-04. The metadata contract and polygon-only spatial defaults are also
+accepted, as are the polygon/API, diagnostic policy, and consumer verification
+requirements, including calculation signatures, condition fields, and
+release-readiness details. Newly labeled comparison-plot requirements still
+need separate acceptance before use.
+
 ## Trigger and authority
 
 Use when adding, correcting, rebuilding, or documenting study relationships.

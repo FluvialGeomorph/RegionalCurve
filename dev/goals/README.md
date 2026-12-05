@@ -3,11 +3,18 @@
 ## Project specification
 
 Start with [RegionalCurve purpose and requirements](project-purpose.md).
-It records maintainer-confirmed purpose, users, responsibility boundaries, and
-policies, including the accepted future extrapolation policy. It links the
-owning feature drafts, source-grounded domain guidance, fluvgeo application
-review, and curation workflow. Detailed requirements remain under review rather
-than forming a complete accepted implementation baseline.
+The maintainer approved the documentation developed so far on 2026-12-04.
+It records accepted purpose, requirements, future policies, domain guidance,
+fluvgeo application context, and the curation workflow, with open choices and
+implementation gaps preserved. The subsequent
+[package defaults and recommendations](../features/curve-compilation.md#accepted-defaults)
+are also accepted. The [metadata contract](../schemas/curve-metadata.md) and
+[spatial defaults](../features/region-geometry.md#accepted-spatial-defaults) are
+accepted with polygon-only region representation. The
+[polygon-region API](../schemas/region-polygons.md), diagnostic policy, and
+concrete fluvgeo verification requirements are also accepted, including the
+calculation interface, condition fields, and release-readiness details. The new
+[comparison-plot requirements](../features/curve-comparison.md) await review.
 
 ## Maintaining goals
 

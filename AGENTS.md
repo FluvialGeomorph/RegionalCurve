@@ -9,6 +9,10 @@ retrieval/application, built to support `fluvgeo`. Preserve source meanings and
 professional judgment; do not introduce novel models or automatic suitability
 decisions as an incidental extension of compilation work.
 
+Maintain this established R package using relevant current rOpenSci guidance and
+the accepted data-package examples in `dev/architecture/data-package-patterns.md`.
+Preserve accepted contracts; review material changes before adopting new guidance.
+
 Project experts own the intent. Help them write and review the specification;
 derive design, implementation, tests, and verification from the accepted written
 requirements. Update and review those requirements when intent changes.

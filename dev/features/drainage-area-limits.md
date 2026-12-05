@@ -2,8 +2,8 @@
 
 Status: Core policy accepted by the maintainer on 2026-12-04 after review of the
 downstream findings. Implementation is a high-value future enhancement, not
-authorized by this documentation task. Detailed diagnostic interfaces remain
-to be designed and reviewed.
+authorized by this documentation task. The diagnostic policy and condition-field
+contract are accepted; implementation and production qualification remain future work.
 Spatial lookup policy is separately owned by [region geometry](region-geometry.md).
 
 Governing purpose: [RegionalCurve purpose and requirements](../goals/project-purpose.md).
@@ -94,8 +94,11 @@ before the measured calls and were not range warnings.
 ## Implementation requirements derived from the accepted policy
 
 The calculation, diagnostic retention, and downstream release-verification
-outcomes are accepted. The following elaborates them for implementation planning;
-specific mechanisms and the additional unavailable-range behavior need review.
+outcomes and their documented elaboration were accepted on 2026-12-04.
+Unspecified mechanisms remain open. Calculating when range information is
+unavailable is now accepted under [curve compilation](curve-compilation.md).
+The accepted [metadata contract](../schemas/curve-metadata.md) defines how to
+distinguish verified, partial, unverified legacy, and unavailable bounds.
 
 - For otherwise valid inputs with a known study range, calculate the same
   estimate outside that range and signal extrapolation without altering the
@@ -122,3 +125,63 @@ compatibility and checking the chosen diagnostic record. Existing downstream
 behavior is evidence for this design work, not a substitute for those checks.
 
 No calculation, warning interface, or downstream implementation was changed.
+
+## Accepted diagnostic contract
+
+Accepted by the maintainer on 2026-12-04, including the exact condition fields
+below. This remains future functionality until implemented and verified.
+
+Use one classed R warning per RHG call that contains out-of-range rows, carrying
+their input positions, relationship IDs, region labels, drainage areas, and
+known bounds. The warning message summarizes affected rows; its structured data
+allows a caller to record all details. A calling handler may collect and muffle
+this specific condition while retaining unrelated warnings and the unchanged
+numeric return value. The accepted class/field names are specified below.
+
+An unavailable or unverified range does not generate a false extrapolation
+warning; expose its accepted range_status through metadata. A partial range can
+flag violation of its known bound but cannot certify the other side. Do not use
+an ambiguous legacy range string for automatic classification.
+
+fluvgeo can aggregate the collected conditions across its repeated calls by
+relationship and affected input in its report or associated log, recording the
+package version and the actual values used. Do not put new attributes on RHG's
+numeric result, replace it with a list, globally alter warn options, or suppress
+all warnings. This is a small native R condition contract, not a new runtime
+service. It still requires concrete consumer review and the accepted production
+qualification before implementation can be delivered.
+
+## Accepted condition fields
+
+Accepted by the maintainer on 2026-12-04.
+
+Use class `regionalcurve_extrapolation`, inheriting from the ordinary R warning
+and condition classes. Besides the standard message/call, carry `package_version`
+as one character value and `data` as an ordinary table with these columns:
+
+| Column | Accepted type and meaning |
+| --- | --- |
+| `input_index` | integer; one-based position in the current numeric call |
+| `relationship_id` | character; exact compiled relationship used |
+| `region_name` | character; existing human-readable curve lookup label |
+| `drainage_area` | double; actual evaluated input in square miles |
+| `drainage_area_min`, `drainage_area_max` | double; verified bounds, typed NA where unknown |
+| `range_status` | character; accepted metadata range status |
+| `direction` | character; `below` or `above` the known reported bound |
+
+Include every affected input once in input order; do not shorten the structured
+table merely because the console message is summarized. Emit one aggregate
+warning per numeric call, not one warning per input. Apply this same contract
+to any accepted future ID evaluator. Missing drainage inputs and unavailable
+equations do not create fabricated extrapolation records.
+
+For repeated downstream calls, retain enough report/log context to distinguish
+different stream cross sections even when their numeric drainage areas coincide.
+A consumer may summarize identical diagnostic rows, but must preserve that
+association and the actual inputs. A plain serialized table or report appendix
+is sufficient; no diagnostic database or separate package is required.
+
+Accepted examples: two out-of-range rows yield one condition containing both
+positions; a calling handler records and muffles only this class under warn=2;
+unrelated warnings still follow the caller's policy. RHG numeric results acquire
+no attributes, metadata columns, or changed units.

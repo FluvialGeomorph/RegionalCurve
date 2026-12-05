@@ -1,9 +1,10 @@
 # Regional-curve domain guidance
 
-Status: Source-grounded scientific context and agent guidance, not a claim of
-novel methodology or validation of every compiled record. Derived implementation
-requirements are in [curve compilation](../features/curve-compilation.md) and
-remain subject to their stated review status.
+Status: Source-grounded scientific context and agent guidance accepted by the
+maintainer on 2026-12-04, not a claim of novel methodology or validation of every
+compiled record. Derived implementation requirements are in
+[curve compilation](../features/curve-compilation.md); new proposals there remain
+subject to their stated review status.
 
 ## Purpose and historical framing
 

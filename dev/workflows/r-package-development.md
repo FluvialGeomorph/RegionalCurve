@@ -17,6 +17,16 @@ legacy code alone. A spec change requires affected implementation to catch up.
 
 ## Choose the standard facility first
 
+Use the [rOpenSci Packaging Guide](https://devguide.ropensci.org/pkg_building.html)
+and the accepted [data-package examples](../architecture/data-package-patterns.md)
+as continuing references for maintaining this established R package. For a
+release or material API/tooling change, check relevant current guidance and
+identify useful changes in the owning documentation. Do not turn that review
+into a package rename, wholesale rewrite, new infrastructure, or a requirement
+to reread every guideline for each small task. Material contract changes still
+need review under the project specification; an external update does not
+automatically override accepted behavior.
+
 | Task | Usual entry point |
 | --- | --- |
 | Load development code | `devtools::load_all()` or `pkgload::load_all()` |
@@ -61,3 +71,36 @@ procedure, removing conflicting instructions. Verify that the AGENTS route and
 this workflow suffice to choose the normal commands without reading a dated
 report. Report relevant verification and remaining exceptions in the response;
 do not create a routine completion narrative. Review generated changes separately.
+
+## Accepted release-readiness details
+
+Status: Accepted by the maintainer on 2026-12-04, supplementing package and
+downstream verification requirements. No release or implementation is authorized
+by this documentation task.
+
+- Keep package code and bundled data on one release version. Record material
+  data corrections, affected relationship IDs, and changed public behavior in
+  NEWS. Consumers record the package version; no second version service is needed.
+- Before the first new data/API release, assign and verify persistent IDs,
+  reconcile dataset help/counts with the actual data, and explicitly label
+  unverified legacy ranges. Do not require recovery of every missing statistic
+  or a wholesale source audit to make routine maintenance possible.
+- Rebuild from the maintained preparation inputs, confirm reproducibility of
+  the compiled values and ID mapping, and compare the generated text copy with
+  the packaged R table. Publish honest counts of included studies/relationships
+  and a brief note on known unsupported/deferred coverage; make no claim of
+  complete global coverage without evidence.
+- Run focused source/API tests, package tests/checks, and affected examples/docs
+  under the standard R workflow. Test supported platforms through ordinary CI
+  as appropriate; do not invent an additional test runner or a fixed coverage
+  percentage as a scientific acceptance criterion.
+- Apply the accepted [fluvgeo verification matrix](../architecture/fluvgeo-consumers.md#accepted-concrete-compatibility-evidence-for-release).
+  The warning feature specifically requires actual production report/export
+  qualification. A polygon-only increment also verifies spatial boundary,
+  overlap, hole, multipart, CRS, and unavailable-geometry cases while leaving
+  nonspatial calculation usable without geometry loading.
+- State unresolved failures and the tested version/runtime in the owning
+  requirement or normal release evidence. Code/data/API conformance must be
+  demonstrated; accepted prose and passing structural checks alone do not
+  establish release readiness. Documentation-only updates need proportional
+  documentation checks and do not trigger the whole release suite.
