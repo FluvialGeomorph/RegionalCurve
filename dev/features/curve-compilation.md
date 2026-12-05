@@ -63,8 +63,9 @@ implied by this compilation task. Extending scope requires explicit review.
    available; independent refitting of every original study is not required by
    the convenience-package purpose. Record corrections and affected consumers.
 
-These requirements do not choose a new physical schema, identifier format,
-database engine, or dependency stack. Extend the established package only where
+The accepted defaults below and linked metadata/calculation contracts define
+identity, field layout, and access semantics. They do not require a database
+engine or larger dependency stack. Extend the established package only where
 an accepted requirement needs it.
 
 ## Accepted retrieval and calculation requirements
@@ -82,9 +83,10 @@ an accepted requirement needs it.
   regressions unless a separately reviewed, explicitly identified method is
   added. Missing study metadata and an unavailable equation are different cases.
 - Define positive, finite drainage-area inputs for the power-law evaluation
-  domain. Exact behavior for zero, negative, NA/NaN/Inf, empty vectors, and length
-  mismatches still needs an accepted API contract; do not silently change legacy
-  behavior while adding a curve or updating documentation.
+  domain. Zero, negative, NA/NaN/Inf, empty-vector, and length-mismatch behavior
+  is defined by the [accepted input policy](#invalid-inputs-and-unavailable-results)
+  and [calculation interface](../schemas/calculation-interface.md). Those are
+  target changes, not permission to alter legacy behavior incidentally.
 - Retain full stored numeric precision in calculation. Output rounding belongs
   to presentation. Any unit conversion must transform coefficients and/or
   values consistently and be verified against the original equation.
@@ -138,7 +140,35 @@ x coordinates to `drainage_area_range`; their correspondence to the empirical
 sample range needs source review before using that field for warnings.
 `region_min_max` parses formatted range strings using regular expressions;
 decimal upper bounds require focused verification before treating plots as
-evidence of study limits. No source audit or code correction was performed here.
+evidence of study limits. Those graph/range findings have not been source-audited
+or corrected.
+
+### Bieger unit normalization concern
+
+Status: Open source/data reconciliation issue. No coefficient correction, unit
+change, or compatibility migration is authorized by this documentation update.
+Observed against the package data at `7466915`, unchanged from baseline `8aa4694`.
+
+The primary source is Bieger et al. (2015), DOI `10.1111/jawr.12282`:
+[author-hosted paper](https://swat.tamu.edu/media/114657/bieger_etal_2015.pdf).
+Equation 1 and Table 2 (PDF pp. 4–5) establish metric channel dimensions and km2
+drainage area. Tables 3–4 (PDF pp. 8–9) supply coefficients and example predictions.
+
+The raw equation CSV and bundled data retain the USA coefficients 2.70/0.352
+(width), 0.30/0.213 (depth), and 0.95/0.540 (area), matching the metric equations.
+`RHG()` instead documents mi2 inputs and ft/ft2 outputs and evaluates these
+coefficients directly without unit conversion. For the source's 1 km2 width
+example, the current equation at 0.3861022 mi2 yields about 1.93145 under the
+documented feet contract; the source's 2.70 m is about 8.85827 ft. This comparison
+was made read-only against the existing bundled row; no value was changed.
+
+Before correcting relevant records, review the complete extraction/conversion
+path and affected Bieger relationships, reproduce source examples in source and
+package units, assess fluvgeo consumers, and document any numeric corrections
+and release impact. Keep the established public unit contract unless a separate
+review changes it. Preserving compatibility does not validate an incorrect
+coefficient, and downstream compensation must not conceal a source-unit error.
+This finding does not establish that every compiled study has been unit-audited.
 
 ## Accepted defaults
 
@@ -285,8 +315,9 @@ Accepted on 2026-12-04. Keep these lightweight within their stated scope.
    audit service. Do not overwrite a distinct older study with a newer one.
 2. **Missing metadata representation:** Use typed R NA values in data and an
    explicit "Unavailable" label in user-facing summaries. Do not mix that text
-   into numeric columns, or convert unknown values to zero. Exact field types
-   and any export-specific representation still need a contract.
+   into numeric columns, or convert unknown values to zero. Field types are
+   defined by the [accepted metadata contract](../schemas/curve-metadata.md).
+   An export-specific representation, if needed, requires its own scoped review.
 3. **Small source-backed reference set:** Establish a few representative examples
    covering a published equation, graph recovery, unit conversion, missing
    dimensions/metadata, and vector inputs; add downstream out-of-range examples

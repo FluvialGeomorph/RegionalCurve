@@ -9,7 +9,7 @@
   capability, polygon-only representation, matching defaults, and field/API contract.
 - [Drainage area limits and downstream outputs](drainage-area-limits.md): accepted
   future policy, required downstream release verification, and baseline evidence.
-- [Curve comparison and plot interpretation](curve-comparison.md): new draft
+- [Curve comparison and plot interpretation](curve-comparison.md): draft
   handling verified/unknown ranges, explicit intervals, and faithful comparisons.
 
 Describe cohesive user-visible or cross-cutting capabilities here when their behavior spans more than one implementation file. Link to authoritative decisions and schemas instead of duplicating them.

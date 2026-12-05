@@ -1,6 +1,6 @@
 # Curve comparison and plot interpretation
 
-Status: New draft for maintainer review. This completes the existing comparison
+Status: Draft for maintainer review. This completes the existing comparison
 capability's requirements; it does not authorize a new plotting framework or
 change implemented plot behavior.
 

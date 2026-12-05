@@ -3,18 +3,17 @@
 ## Project specification
 
 Start with [RegionalCurve purpose and requirements](project-purpose.md).
-The maintainer approved the documentation developed so far on 2026-12-04.
-It records accepted purpose, requirements, future policies, domain guidance,
-fluvgeo application context, and the curation workflow, with open choices and
-implementation gaps preserved. The subsequent
-[package defaults and recommendations](../features/curve-compilation.md#accepted-defaults)
-are also accepted. The [metadata contract](../schemas/curve-metadata.md) and
-[spatial defaults](../features/region-geometry.md#accepted-spatial-defaults) are
-accepted with polygon-only region representation. The
-[polygon-region API](../schemas/region-polygons.md), diagnostic policy, and
-concrete fluvgeo verification requirements are also accepted, including the
-calculation interface, condition fields, and release-readiness details. The new
-[comparison-plot requirements](../features/curve-comparison.md) await review.
+The [governing specification owners](project-purpose.md#governing-specification-owners)
+identify the accepted requirements and contracts. Each owner records its scope,
+remaining evidence needs, and implementation alignment. Acceptance defines target
+behavior; it does not establish conformance or authorize implementation.
+The [comparison-plot requirements](../features/curve-comparison.md) remain a draft.
+
+Before a relevant implementation increment, resolve its recorded source/data
+gaps, including the [Bieger unit concern](../features/curve-compilation.md#bieger-unit-normalization-concern),
+select source-backed fixtures and justified tolerances, and obtain implementation
+authority. GIS assets and consumer report/log integration are increment-specific
+choices, not reasons to reopen settled contracts.
 
 ## Maintaining goals
 

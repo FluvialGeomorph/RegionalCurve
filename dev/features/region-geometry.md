@@ -2,7 +2,7 @@
 
 Status: Future capability, policies, safeguards, spatial defaults, and acceptance
 examples accepted by the maintainer on 2026-12-04, with explicit polygon-only
-region representation. Newly labeled proposals remain pending review.
+region representation. Explicit proposals remain pending review.
 This document does not authorize implementation or establish a delivery order.
 
 Governing purpose: [RegionalCurve purpose and requirements](../goals/project-purpose.md).
@@ -88,8 +88,10 @@ Keep this a separate future increment after core data/range reconciliation.
 Use an ordinary sf polygon table plus a small relationship-to-region mapping;
 avoid copying the same polygon for each dimension. Geometry identity is distinct
 from `relationship_id`. Several relationships may share one documented boundary,
-while similarly named regions need not share geometry. Exact fields and file
-format remain open; no vector dataset is created by this specification work.
+while similarly named regions need not share geometry. Fields and accessor
+signatures are defined in the [accepted polygon-region contract](../schemas/region-polygons.md).
+Source GIS assets, storage CRS, and distribution format remain increment-specific
+choices; no vector dataset is created by this specification work.
 
 - **Inputs:** Initially accept one site point or one study-area polygon at a time
   as sf/sfc with a known CRS. No geocoding, guessed CRS, or implicit interpretation

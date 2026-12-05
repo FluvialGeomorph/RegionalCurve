@@ -1,11 +1,9 @@
 # Curate a published regional curve
 
-Status: Procedure and linked package defaults accepted by the maintainer on
-2026-12-04. The metadata contract and polygon-only spatial defaults are also
-accepted, as are the polygon/API, diagnostic policy, and consumer verification
-requirements, including calculation signatures, condition fields, and
-release-readiness details. Newly labeled comparison-plot requirements still
-need separate acceptance before use.
+Status: Procedure and linked governing contracts accepted by the maintainer on
+2026-12-04. Follow each owner for its current scope and evidence needs. The
+comparison-plot requirements remain draft and require acceptance before use;
+this procedure does not authorize implementation by itself.
 
 ## Trigger and authority
 
@@ -24,6 +22,10 @@ scientific model, custom runtime, or full reanalysis of every source study.
    eligibility, equation support, units, or selection semantics are unresolved
    for the task, draft that choice in its owning feature and obtain review
    before implementation. Read-only source assessment may continue.
+   After acceptance or a newly discovered source conflict, use
+   [specification consistency](maintain-specification-consistency.md) to reconcile
+   the owning requirement and affected summaries; keep unresolved scientific
+   issues explicit rather than silently selecting one interpretation.
 2. Inspect the actual source equation/table/figure and study limitations, existing
    compiled record and preparation steps, help, tests, and consumers. Keep exact
    page/table/figure references where available. If access is incomplete, state

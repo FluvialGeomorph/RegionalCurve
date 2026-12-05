@@ -81,9 +81,14 @@ package or declarations that all affected calculations are wrong.
 
 Keep existing names, units, vector ordering, missing-dimension behavior, and
 numeric return shapes stable unless an explicit reviewed migration changes them.
-Expose richer provenance and future spatial matches through a compatible design;
-the exact API has not been selected. A source correction may change numbers,
-but must have evidence, affected-consumer review, and release documentation.
+The accepted [metadata](../schemas/curve-metadata.md),
+[selection/calculation](../schemas/calculation-interface.md), and
+[polygon-region](../schemas/region-polygons.md) contracts define the compatible
+public interfaces. Consumer-specific diagnostic/report integration and production
+verification remain outstanding. A source correction may change numbers, but
+requires evidence, affected-consumer review, and release documentation. Include
+the [Bieger unit concern](../features/curve-compilation.md#bieger-unit-normalization-concern)
+in that review; do not silently compensate by changing fluvgeo inputs or units.
 
 Verification should cover cross-section comparisons, bankfull sensitivity,
 tables/plots, and regional-discharge stream power with known and missing

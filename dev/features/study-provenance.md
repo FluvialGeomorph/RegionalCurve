@@ -1,8 +1,9 @@
 # Study provenance and informed application
 
 Status: Requirements and acceptance examples accepted by the maintainer on
-2026-12-04. Unspecified interfaces and open questions remain unresolved; approval
-does not imply implementation conformance.
+2026-12-04. Field and calculation interfaces are defined by the linked accepted
+contracts. Source-backed verification and methods metadata beyond the agreed
+information scope remain open; approval does not imply implementation conformance.
 
 Governing purpose: [RegionalCurve purpose and requirements](../goals/project-purpose.md).
 
@@ -64,7 +65,8 @@ site-selection algorithms are established by these requirements.
   reference from the package.
 - Given a compiled curve with unavailable study metadata, the curve remains
   available and each missing attribute is explicitly identified as unavailable.
-  Concrete interface checks remain to be specified.
+  Use the accepted field types and selector/calculation semantics; choose
+  source-backed fixtures and concrete test assertions for the implementation increment.
 - Given two candidate relationships, guidance helps the user consider their
   study methods and quality rather than infer equal reliability from their
   common inclusion in the database.
@@ -72,10 +74,10 @@ site-selection algorithms are established by these requirements.
   sample coverage across drainage sizes, and strong fit, guidance allows those
   factors to inform judgment without claiming applicability to every site.
 
-These accepted examples still require concrete source-backed cases and detailed
-interface assertions before implementation verification can be complete.
+These examples require source-backed fixtures and verification against the
+accepted metadata and calculation contracts before delivery.
 
-## Open questions
+## Related decisions and remaining evidence
 
 - Publication eligibility, graph-only/unsupported forms, relationship identity,
   and typed missing values are resolved by the
