@@ -4,6 +4,11 @@
 
 `RegionalCurve` is the current repository. Treat its code, tests, configuration, and maintained documentation as the authoritative evidence for repository-local behavior.
 
+This is a convenience package for compiling published regional curves and simple
+retrieval/application, built to support `fluvgeo`. Preserve source meanings and
+professional judgment; do not introduce novel models or automatic suitability
+decisions as an incidental extension of compilation work.
+
 Project experts own the intent. Help them write and review the specification;
 derive design, implementation, tests, and verification from the accepted written
 requirements. Update and review those requirements when intent changes.
@@ -36,6 +41,9 @@ evidence of implemented behavior, not automatically accepted design intent.
 - Repeatable development procedures: `dev/workflows/`
 - Exact structural contracts: `dev/schemas/`
 - Cohesive user-visible capabilities: `dev/features/`
+- Published-curve addition, correction, rebuilding, or scientific documentation: read `dev/workflows/curate-regional-curves.md` and `dev/architecture/regional-curve-domain.md`; use the original study for record-level scientific evidence.
+- `fluvgeo` integration or numeric/data compatibility: `dev/architecture/fluvgeo-consumers.md` and the owning feature requirements.
+- Out-of-range calculations and warnings: `dev/features/drainage-area-limits.md`; region polygons and spatial matches: `dev/features/region-geometry.md`. Both are future enhancements, not currently delivered behavior.
 - Resumable unfinished work: `dev/checkpoints/current/`
 - R package code, dependencies, tests, documentation, build/check tooling or development automation: read `dev/workflows/r-package-development.md` before choosing tools or editing; inspect `DESCRIPTION`, `NAMESPACE`, `R/`, `man/`, and `tests/testthat/` as applicable.
 

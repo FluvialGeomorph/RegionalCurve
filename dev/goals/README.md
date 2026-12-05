@@ -1,5 +1,16 @@
 # Goals
 
+## Project specification
+
+Start with [RegionalCurve purpose and requirements](project-purpose.md).
+It records maintainer-confirmed purpose, users, responsibility boundaries, and
+policies, including the accepted future extrapolation policy. It links the
+owning feature drafts, source-grounded domain guidance, fluvgeo application
+review, and curation workflow. Detailed requirements remain under review rather
+than forming a complete accepted implementation baseline.
+
+## Maintaining goals
+
 Help project experts express and review the written specification that governs
 the work. Tooling supports their authorship; experts retain authority over intent.
 
