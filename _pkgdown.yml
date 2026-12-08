@@ -33,3 +33,12 @@ reference:
   contents:
   - check_dimensionType
   - check_regions
+
+navbar:
+  structure:
+    left: [intro, reference, articles, news, spec]
+    right: [search, github]
+  components:
+    spec:
+      text: Specification book
+      href: spec/index.html
