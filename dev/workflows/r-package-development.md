@@ -122,6 +122,8 @@ or API enhancements described elsewhere in the specification.
 Run package tests and calculate coverage without a live vulnerability service.
 The coverage workflow calculates with `covr::package_coverage()`, writes a
 Cobertura report, and uploads that report once through the Codecov action.
+Authenticate that upload with GitHub's short-lived OIDC identity; no stored
+Codecov upload token is required. The coverage job needs `id-token: write`.
 Keep third-party upload failures distinguishable from test failures and retain
 test logs when the job fails. oysteR is no longer a package dependency or test.
 

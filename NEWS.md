@@ -11,7 +11,8 @@
 * Remove oysteR from package dependencies and unit tests. Its external-service
   authentication failure prevented otherwise passing tests from reporting coverage.
 * Calculate coverage locally in the CI job and upload the Cobertura report once
-  through the current Codecov action; update checkout and artifact actions.
+  through the current Codecov action using GitHub OIDC authentication, without a
+  stored upload token; update checkout and artifact actions.
 * Refresh the README, package site and specification book for this release.
 * Correct malformed function-family markup in the generated help pages.
 

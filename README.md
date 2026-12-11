@@ -81,9 +81,11 @@ To install the `RegionalCurve` package, install from GitHub using the
     remotes::install_github(repo = "FluvialGeomorph/RegionalCurve@*release")
 
 Package releases use calendar versions (`YYYY.M.D`), starting with
-`2026.12.11`. See [NEWS](NEWS.md) for changes and compatibility notes.
-The command above installs the latest published release; to install the
-current development source, omit `@*release`.
+`2026.12.11`. See
+[NEWS](https://fluvialgeomorph.github.io/RegionalCurve/news/index.html)
+for changes and compatibility notes. The command above installs the
+latest published release; to install the current development source,
+omit `@*release`.
 
 ## Project specification and documentation
 
@@ -96,8 +98,9 @@ implemented or verified.
 Maintainers build pkgdown and the specification book manually and
 locally, then review them before any separate publication. The commands
 and release checks are in [the development
-workflow](dev/workflows/r-package-development.md). GitHub continues to
-run package coverage tests; it no longer builds pkgdown.
+workflow](https://github.com/FluvialGeomorph/RegionalCurve/blob/main/dev/workflows/r-package-development.md).
+GitHub continues to run package coverage tests; it no longer builds
+pkgdown.
 
 ## Calculating Hyrdaulic Dimensions
 
