@@ -46,7 +46,7 @@ region_graph(regions, dimension_types)
 
 }
 \seealso{
-Other {visualizations}: 
-\code{\link{region_dimension_graph}()}
+Other visualizations:
+\code{\link[=region_dimension_graph]{region_dimension_graph()}}
 }
-\concept{{visualizations}}
+\concept{visualizations}

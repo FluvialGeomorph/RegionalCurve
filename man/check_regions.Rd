@@ -21,7 +21,7 @@ regional_curve$region_name.
 \ifelse{html}{\href{https://lifecycle.r-lib.org/articles/stages.html#stable}{\figure{lifecycle-stable.svg}{options: alt='[Stable]'}}}{\strong{[Stable]}}
 }
 \seealso{
-Other {check functions}: 
-\code{\link{check_dimensionType}()}
+Other check functions:
+\code{\link[=check_dimensionType]{check_dimensionType()}}
 }
-\concept{{check functions}}
+\concept{check functions}

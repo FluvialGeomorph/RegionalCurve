@@ -25,10 +25,10 @@ df <- region_min_max(regions)
 
 }
 \seealso{
-Other {data}: 
-\code{\link{RHG_graph}()},
-\code{\link{RHG_graph_coefficients}()},
+Other data:
+\code{\link[=RHG_graph]{RHG_graph()}},
+\code{\link[=RHG_graph_coefficients]{RHG_graph_coefficients()}},
 \code{\link{regional_curve}},
-\code{\link{regional_curves}()}
+\code{\link[=regional_curves]{regional_curves()}}
 }
-\concept{{data}}
+\concept{data}

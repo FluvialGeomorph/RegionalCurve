@@ -12,7 +12,7 @@
 #' @return Returns TRUE if the `regions` parameter listed in the package data
 #' frame regional_curve$region_name.
 #'
-#' @family {check functions}
+#' @family check functions
 #'
 #' @importFrom cli cli_abort
 #'

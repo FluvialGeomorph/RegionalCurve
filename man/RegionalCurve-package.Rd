@@ -22,6 +22,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Michael Dougherty \email{Michael.P.Dougherty@usace.army.mil} (\href{https://orcid.org/0000-0002-1465-5927}{ORCID})
   \item Christopher Haring \email{Christopher.P.Haring@usace.army.mil} (\href{https://orcid.org/0009-0004-3834-9811}{ORCID})
 }
 

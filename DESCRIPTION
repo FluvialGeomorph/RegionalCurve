@@ -1,7 +1,7 @@
 Type: Package
 Package: RegionalCurve
 Title: A Collection of Hydraulic Regional Curve Relationships
-Version: 0.1.7
+Version: 2026.12.11
 Authors@R: c(
   person("Michael", "Dougherty", 
          email = "Michael.P.Dougherty@usace.army.mil", 
@@ -39,7 +39,6 @@ Suggests:
     covr,
     kableExtra,
     knitr,
-    oysteR,
     patchwork,
     rmarkdown,
     testthat (>= 3.0.0)
@@ -50,4 +49,4 @@ Config/testthat/parallel: true
 Encoding: UTF-8
 LazyData: true
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.2
+Config/roxygen2/version: 8.1.0

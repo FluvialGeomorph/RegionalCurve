@@ -49,7 +49,7 @@ region_dimension_graph(regions, "depth")
 
 }
 \seealso{
-Other {visualizations}: 
-\code{\link{region_graph}()}
+Other visualizations:
+\code{\link[=region_graph]{region_graph()}}
 }
-\concept{{visualizations}}
+\concept{visualizations}

@@ -20,7 +20,7 @@ Check to determine the if a valid dimension type has been
 supplied.
 }
 \seealso{
-Other {check functions}: 
-\code{\link{check_regions}()}
+Other check functions:
+\code{\link[=check_regions]{check_regions()}}
 }
-\concept{{check functions}}
+\concept{check functions}

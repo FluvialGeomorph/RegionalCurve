@@ -29,7 +29,7 @@
 #' * Both axes on log scale (aka "log-log graph").
 
 #'
-#' @family {visualizations}
+#' @family visualizations
 #'
 #' @examples
 #' regions = c("Minnesota Eastern", "Minnesota Western")

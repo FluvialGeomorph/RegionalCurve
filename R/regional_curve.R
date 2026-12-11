@@ -18,6 +18,6 @@
 #'   \item{reference}{the citation of the study}
 #' }
 #'
-#' @family {data}
+#' @family data
 #'
 "regional_curve"

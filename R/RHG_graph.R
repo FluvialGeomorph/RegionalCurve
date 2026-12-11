@@ -19,7 +19,7 @@
 #' @details  Used internally to convert historic studies that do not report
 #'     regional relationships using the "power function" convention.
 #'
-#' @family {data}
+#' @family data
 #'
 #' @examples
 #' # Calculate the cross sectional area for a watershed with drainage area = 1

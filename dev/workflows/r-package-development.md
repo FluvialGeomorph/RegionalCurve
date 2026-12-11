@@ -80,8 +80,15 @@ do not create a routine completion narrative. Review generated changes separatel
 ## Accepted release-readiness details
 
 Status: Accepted by the maintainer on 2026-12-04, supplementing package and
-downstream verification requirements. No release or implementation is authorized
-by this documentation task.
+downstream verification requirements. The maintainer authorized the maintenance
+release preparation, date versioning, local documentation builds, and removal of
+the oysteR test on 2026-12-11. This does not authorize the future scientific/data
+or API enhancements described elsewhere in the specification.
+
+- Use calendar versions `YYYY.M.D` (for example, `2026.12.11`) rather than semantic
+  versions. Keep DESCRIPTION, NEWS and generated package documentation aligned.
+  Describe compatibility changes explicitly in NEWS; a date does not encode them.
+  Keep historical version identifiers and dated verification evidence unchanged.
 
 - Keep package code and bundled data on one release version. Record material
   data corrections, affected relationship IDs, and changed public behavior in
@@ -110,6 +117,21 @@ by this documentation task.
   establish release readiness. Documentation-only updates need proportional
   documentation checks and do not trigger the whole release suite.
 
+## Coverage and dependency security
+
+Run package tests and calculate coverage without a live vulnerability service.
+The coverage workflow calculates with `covr::package_coverage()`, writes a
+Cobertura report, and uploads that report once through the Codecov action.
+Keep third-party upload failures distinguishable from test failures and retain
+test logs when the job fails. oysteR is no longer a package dependency or test.
+
+Dependency vulnerability review is a separate maintenance concern, not a claim
+established by passing tests. GitHub Dependabot supports GitHub Actions updates
+but does not currently support R DESCRIPTION dependencies; it is not a drop-in
+replacement R vulnerability audit. Any future R scanner requires review of its
+coverage, service/authentication requirements and maintenance burden before
+adoption. No replacement scanner or security-service account is required here.
+
 
 ## Specification book
 
@@ -118,11 +140,18 @@ SME review; it complements the package reference and developer articles.
 Setup/build/check use the installed reproducibleai functions use_spec_book(),
 build_spec_book(), and check_spec_book(). The presentation files are owned here.
 
-Build the main site with pkgdown first when needed, then rebuild the owned
+Build both sites manually and locally; no GitHub workflow builds or deploys
+pkgdown on pushes, pull requests or releases. Render README.md from README.Rmd
+after metadata or example edits. Build the main site with pkgdown first, then rebuild the owned
 docs/spec subtree with reproducibleai::build_spec_book("."). Check freshness
 with reproducibleai::check_spec_book(".", strict = TRUE) after source edits.
 The Specification book navbar entry points to spec/index.html. Local builds do
 not publish, upgrade existing agent instructions, or change scientific behavior.
+Generated docs remain ignored by Git. Publishing the locally reviewed site to
+the existing gh-pages branch is an explicit separate operation; removing the
+old build workflow does not remove the last published site or publish local edits.
+When publishing the prebuilt site, include an empty `.nojekyll` at its root so
+GitHub Pages serves the generated HTML and Markdown snapshots without Jekyll.
 
 This repository and its book function independently of sibling checkouts/books.
 Cross-repository relationships remain labeled unbundled/unassessed reference

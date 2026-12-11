@@ -14,10 +14,9 @@ An R Package of Hydraulic Regional Curve Relationships
 [![LifeCycle](https://img.shields.io/badge/lifecycle-stable-green)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![Project Status:
 Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
-[![packageversion](https://img.shields.io/badge/Package%20version-0.1.7-orange.svg?style=flat-square)](commits/master)
-[![Last-changedate](https://img.shields.io/badge/last%20change-2025--02--18-yellowgreen.svg)](/commits/main)
+[![packageversion](https://img.shields.io/badge/Package%20version-2026.12.11-orange.svg?style=flat-square)](https://github.com/FluvialGeomorph/RegionalCurve/commits/main)
+[![Last-changedate](https://img.shields.io/badge/last%20change-2026--12--11-yellowgreen.svg)](/commits/main)
 [![Licence](https://img.shields.io/badge/licence-CC0-blue.svg)](http://choosealicense.com/licenses/cc0-1.0/)
-[![Dependencies](https://img.shields.io/badge/dependencies-7/24-orange?style=flat)](#)
 [![License:
 CC0](https://img.shields.io/badge/License-CC0-lightgrey.svg)](https://choosealicense.com/licenses/cc0-1.0/)
 [![codecov](https://codecov.io/gh/FluvialGeomorph/RegionalCurve/graph/badge.svg?token=ITOTR1Y9OX)](https://codecov.io/gh/FluvialGeomorph/RegionalCurve)
@@ -33,9 +32,9 @@ hydraulic dimension relationship studies into a single database that
 exists as open source. The `RegionalCurve` package seeks to fill that
 gap by:
 
--   Compiling regional hydraulic relationships into a single database.
--   Providing assessor functions to streamline application of these
-    relationships in other studies.
+- Compiling regional hydraulic relationships into a single database.
+- Providing assessor functions to streamline application of these
+  relationships in other studies.
 
 ## Funding
 
@@ -44,17 +43,17 @@ gap by:
 Funding for development and maintenance of FluvialGeomorph has been
 provided by the following US Army Corps of Engineers (USACE) programs:
 
--   [Flood and Coastal Risk
-    Management](https://www.erdc.usace.army.mil/Locations/CHL/Flood-Coastal-Risk-Management/)
--   [Ecosystem Management and Restoration Research Program
-    (EMRRP)](https://emrrp.el.erdc.dren.mil)
--   [Regional Sediment Management Program
-    (RSM)](https://rsm.usace.army.mil/)
--   [Mississippi River Geomorphology and Potamology Program
-    (MRG&P)](https://www.mvd.usace.army.mil/Missions/Mississippi-River-Science-Technology/MS-River-Geomorphology-Potamology/)
--   [Flood Risk Management Program
-    (FRM)](https://www.iwr.usace.army.mil/Missions/Flood-Risk-Management/Flood-Risk-Management-Program/)
--   [Engineering With Nature (EWN)](https://ewn.el.erdc.dren.mil/)
+- [Flood and Coastal Risk
+  Management](https://www.erdc.usace.army.mil/Locations/CHL/Flood-Coastal-Risk-Management/)
+- [Ecosystem Management and Restoration Research Program
+  (EMRRP)](https://emrrp.el.erdc.dren.mil)
+- [Regional Sediment Management Program
+  (RSM)](https://rsm.usace.army.mil/)
+- [Mississippi River Geomorphology and Potamology Program
+  (MRG&P)](https://www.mvd.usace.army.mil/Missions/Mississippi-River-Science-Technology/MS-River-Geomorphology-Potamology/)
+- [Flood Risk Management Program
+  (FRM)](https://www.iwr.usace.army.mil/Missions/Flood-Risk-Management/Flood-Risk-Management-Program/)
+- [Engineering With Nature (EWN)](https://ewn.el.erdc.dren.mil/)
 
 <p float="left">
 <img src="man/figures/chl.png" height=75 />
@@ -68,18 +67,37 @@ provided by the following US Army Corps of Engineers (USACE) programs:
 
 ## Authors
 
--   Christopher Haring, Fluvial Geomorphologist/Research Physical
-    Scientist, U.S. Army Corps of Engineers
-    <a itemprop="sameAs" content="https://orcid.org/0009-0004-3834-9811" href="https://orcid.org/0009-0004-3834-9811" target="orcid.widget" rel="me noopener noreferrer" style="vertical-align:top;"><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" alt="ORCID iD icon" style="width:1em;margin-right:.5em;"/>https://orcid.org/0009-0004-3834-9811</a>
--   Michael Dougherty, Geographer, U.S. Army Corps of Engineers
-    <a itemprop="sameAs" content="https://orcid.org/0000-0002-1465-5927" href="https://orcid.org/0000-0002-1465-5927" target="orcid.widget" rel="me noopener noreferrer" style="vertical-align:top;"><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" style="width:1em;margin-right:.5em;" alt="ORCID iD icon">https://orcid.org/0000-0002-1465-5927</a>
+- Christopher Haring, Fluvial Geomorphologist/Research Physical
+  Scientist, U.S. Army Corps of Engineers
+  <a itemprop="sameAs" content="https://orcid.org/0009-0004-3834-9811" href="https://orcid.org/0009-0004-3834-9811" target="orcid.widget" rel="me noopener noreferrer" style="vertical-align:top;"><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" alt="ORCID iD icon" style="width:1em;margin-right:.5em;"/>https://orcid.org/0009-0004-3834-9811</a>
+- Michael Dougherty, Geographer, U.S. Army Corps of Engineers
+  <a itemprop="sameAs" content="https://orcid.org/0000-0002-1465-5927" href="https://orcid.org/0000-0002-1465-5927" target="orcid.widget" rel="me noopener noreferrer" style="vertical-align:top;"><img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" style="width:1em;margin-right:.5em;" alt="ORCID iD icon">https://orcid.org/0000-0002-1465-5927</a>
 
 ## Install
 
 To install the `RegionalCurve` package, install from GitHub using the
 `remotes` package:
 
-    remotes::install_github(repo = "FluvialGeomorph/RegionalCurve@*release)
+    remotes::install_github(repo = "FluvialGeomorph/RegionalCurve@*release")
+
+Package releases use calendar versions (`YYYY.M.D`), starting with
+`2026.12.11`. See [NEWS](NEWS.md) for changes and compatibility notes.
+The command above installs the latest published release; to install the
+current development source, omit `@*release`.
+
+## Project specification and documentation
+
+The [package website](https://fluvialgeomorph.github.io/RegionalCurve/)
+documents the implemented package. Its Specification book link opens the
+detailed project requirements, designs and known gaps. Accepted
+requirements for future work are not claims that those capabilities are
+implemented or verified.
+
+Maintainers build pkgdown and the specification book manually and
+locally, then review them before any separate publication. The commands
+and release checks are in [the development
+workflow](dev/workflows/r-package-development.md). GitHub continues to
+run package coverage tests; it no longer builds pkgdown.
 
 ## Calculating Hyrdaulic Dimensions
 
@@ -124,7 +142,7 @@ The table below lists the regional hydraulic dimension relationship
 studies included in this package. It lists the dimensions calculated for
 each regional analysis.
 
-<table class="table table-striped table-hover" style="color: black; margin-left: auto; margin-right: auto;">
+<table class="table table-striped table-hover" style="margin-left: auto; margin-right: auto;">
 <thead>
 <tr>
 <th style="text-align:left;">

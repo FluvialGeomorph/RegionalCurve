@@ -1,9 +1,3 @@
-test_that("Test expect_secure", {
-  skip_on_cran()
-  ## Security check
-  oysteR::expect_secure("RegionalCurve")
-})
-
 test_that("dimensionType = 'width'", {
   expect_equal(RHG(region = "MA", drainageArea = 1,   dimensionType = "width"),
                15.04180, tolerance = 1e-4)

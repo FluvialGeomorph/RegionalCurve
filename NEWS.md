@@ -1,3 +1,25 @@
+# RegionalCurve 2026.12.11
+
+## Maintenance and documentation
+
+* Adopt date-based package versions (`YYYY.M.D`) in place of semantic versions.
+* Add the reviewed project specification and local specification book, with
+  framework updates that preserve RegionalCurve's scientific requirements.
+* Build pkgdown and the specification book manually and locally; remove the
+  automatic GitHub pkgdown build/deployment workflow. Existing published pages
+  remain available; local rebuilds do not publish them.
+* Remove oysteR from package dependencies and unit tests. Its external-service
+  authentication failure prevented otherwise passing tests from reporting coverage.
+* Calculate coverage locally in the CI job and upload the Cobertura report once
+  through the current Codecov action; update checkout and artifact actions.
+* Refresh the README, package site and specification book for this release.
+* Correct malformed function-family markup in the generated help pages.
+
+This maintenance release does not change published curve coefficients, data,
+calculation behavior or public interfaces. Accepted future requirements, including
+the recorded Bieger unit concern, remain unimplemented or unverified as documented
+in their specification owners.
+
 # RegionalCurve v0.1.7 (Release date: 2025-02-05)
 
 ## Major Changes

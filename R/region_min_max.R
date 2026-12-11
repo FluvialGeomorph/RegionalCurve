@@ -11,7 +11,7 @@
 #'
 #' @return A data frame.
 #'
-#' @family {data}
+#' @family data
 #'
 #' @examples
 #' regions = c("Minnesota Eastern", "Minnesota Western")

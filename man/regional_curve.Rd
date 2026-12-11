@@ -28,11 +28,11 @@ A dataset containing the regional hydraulic geometry curve data for streams
 in North America. The variables in this dataset are as follows:
 }
 \seealso{
-Other {data}: 
-\code{\link{RHG_graph}()},
-\code{\link{RHG_graph_coefficients}()},
-\code{\link{region_min_max}()},
-\code{\link{regional_curves}()}
+Other data:
+\code{\link[=RHG_graph]{RHG_graph()}},
+\code{\link[=RHG_graph_coefficients]{RHG_graph_coefficients()}},
+\code{\link[=region_min_max]{region_min_max()}},
+\code{\link[=regional_curves]{regional_curves()}}
 }
-\concept{{data}}
+\concept{data}
 \keyword{datasets}

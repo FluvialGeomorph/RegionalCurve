@@ -50,10 +50,10 @@ RHG_graph_coefficients(region = "Eastern United States",
 
 }
 \seealso{
-Other {data}: 
-\code{\link{RHG_graph}()},
-\code{\link{region_min_max}()},
+Other data:
+\code{\link[=RHG_graph]{RHG_graph()}},
+\code{\link[=region_min_max]{region_min_max()}},
 \code{\link{regional_curve}},
-\code{\link{regional_curves}()}
+\code{\link[=regional_curves]{regional_curves()}}
 }
-\concept{{data}}
+\concept{data}
