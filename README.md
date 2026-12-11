@@ -1,7 +1,7 @@
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 <!-- rmarkdown::render(input="README.Rmd", output_file = "README.md", output_format = "md_document") -->
 
-<img src="man/figures/rc-3-logo.png" width="250" align="right"/>
+<img src="man/figures/rc-3-logo.png" alt="RegionalCurve package logo" width="250" align="right"/>
 
 # RegionalCurve
 
@@ -15,11 +15,10 @@ An R Package of Hydraulic Regional Curve Relationships
 [![Project Status:
 Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 [![packageversion](https://img.shields.io/badge/Package%20version-2026.12.11-orange.svg?style=flat-square)](https://github.com/FluvialGeomorph/RegionalCurve/commits/main)
-[![Last-changedate](https://img.shields.io/badge/last%20change-2026--12--11-yellowgreen.svg)](/commits/main)
-[![Licence](https://img.shields.io/badge/licence-CC0-blue.svg)](http://choosealicense.com/licenses/cc0-1.0/)
+[![Last-changedate](https://img.shields.io/badge/last%20change-2026--12--11-yellowgreen.svg)](https://github.com/FluvialGeomorph/RegionalCurve/commits/main)
 [![License:
 CC0](https://img.shields.io/badge/License-CC0-lightgrey.svg)](https://choosealicense.com/licenses/cc0-1.0/)
-[![codecov](https://codecov.io/gh/FluvialGeomorph/RegionalCurve/graph/badge.svg?token=ITOTR1Y9OX)](https://codecov.io/gh/FluvialGeomorph/RegionalCurve)
+[![codecov](https://codecov.io/gh/FluvialGeomorph/RegionalCurve/branch/main/graph/badge.svg)](https://codecov.io/gh/FluvialGeomorph/RegionalCurve)
 <!-- badges: end -->
 
 ## Need
@@ -38,7 +37,7 @@ gap by:
 
 ## Funding
 
-<img src="man/figures/chl.png" width=125 align="right" />
+<img src="man/figures/chl.png" alt="USACE Coastal and Hydraulics Laboratory" width=125 align="right" />
 
 Funding for development and maintenance of FluvialGeomorph has been
 provided by the following US Army Corps of Engineers (USACE) programs:
@@ -56,13 +55,13 @@ provided by the following US Army Corps of Engineers (USACE) programs:
 - [Engineering With Nature (EWN)](https://ewn.el.erdc.dren.mil/)
 
 <p float="left">
-<img src="man/figures/chl.png" height=75 />
-<img src="man/figures/EMRRP_logo_200.png" height=75 />
-<img src="man/figures/RSM_200.png" height=75 />
-<img src="man/figures/MRG&P_300.png" height=75 />
-<img src="man/figures/FRMP_200.png" height=75 />
-<img src="man/figures/SilverJackets_200.png" height=75 />
-<img src="man/figures/EWN_200.png" height=75 />
+<img src="man/figures/chl.png" alt="Coastal and Hydraulics Laboratory" height=75 />
+<img src="man/figures/EMRRP_logo_200.png" alt="Ecosystem Management and Restoration Research Program" height=75 />
+<img src="man/figures/RSM_200.png" alt="Regional Sediment Management Program" height=75 />
+<img src="man/figures/MRG&P_300.png" alt="Mississippi River Geomorphology and Potamology Program" height=75 />
+<img src="man/figures/FRMP_200.png" alt="Flood Risk Management Program" height=75 />
+<img src="man/figures/SilverJackets_200.png" alt="Silver Jackets" height=75 />
+<img src="man/figures/EWN_200.png" alt="Engineering With Nature" height=75 />
 </p>
 
 ## Authors
@@ -95,9 +94,11 @@ detailed project requirements, designs and known gaps. Accepted
 requirements for future work are not claims that those capabilities are
 implemented or verified.
 
-Maintainers build pkgdown and the specification book manually and
-locally, then review them before any separate publication. The commands
-and release checks are in [the development
+Maintainers build pkgdown into `docs/` and the specification book into
+`docs/spec/` manually and locally. Review, commit and push those
+generated files to `main` to publish both sites through GitHub Pages
+from `main:/docs`. The commands and release checks are in [the
+development
 workflow](https://github.com/FluvialGeomorph/RegionalCurve/blob/main/dev/workflows/r-package-development.md).
 GitHub continues to run package coverage tests; it no longer builds
 pkgdown.

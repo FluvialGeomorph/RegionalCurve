@@ -1,0 +1,1481 @@
+{
+  "tool": "reproducibleai-spec-book",
+  "schema_version": 1,
+  "project": "RegionalCurve",
+  "package_version": "2026.12.8",
+  "base_commit": "43d9f5945d5e94969d504f326e11827a13cdd8b0",
+  "quarto_version": "1.11.9",
+  "inventory": [
+    "AGENTS.md",
+    "dev/README.md",
+    "dev/agentic-context.yml",
+    "dev/architecture/README.md",
+    "dev/architecture/data-package-patterns.md",
+    "dev/architecture/fluvgeo-consumers.md",
+    "dev/architecture/regional-curve-domain.md",
+    "dev/checkpoints/README.md",
+    "dev/checkpoints/archive/README.md",
+    "dev/checkpoints/current/README.md",
+    "dev/checkpoints/template.md",
+    "dev/decisions/README.md",
+    "dev/decisions/template.md",
+    "dev/features/README.md",
+    "dev/features/curve-comparison.md",
+    "dev/features/curve-compilation.md",
+    "dev/features/drainage-area-limits.md",
+    "dev/features/region-geometry.md",
+    "dev/features/study-provenance.md",
+    "dev/goals/README.md",
+    "dev/goals/project-purpose.md",
+    "dev/governance/README.md",
+    "dev/governance/artifact-lifecycle.md",
+    "dev/schemas/README.md",
+    "dev/schemas/calculation-interface.md",
+    "dev/schemas/checkpoint.md",
+    "dev/schemas/curve-metadata.md",
+    "dev/schemas/region-polygons.md",
+    "dev/scripts/README.md",
+    "dev/workflows/README.md",
+    "dev/workflows/complete-development-task.md",
+    "dev/workflows/conversational-onboarding.md",
+    "dev/workflows/curate-regional-curves.md",
+    "dev/workflows/maintain-specification-consistency.md",
+    "dev/workflows/r-package-development.md",
+    "dev/workflows/update-agentic-context.md"
+  ],
+  "excluded": [],
+  "input_hashes": {
+    "AGENTS.md": "d54bdf241ba127f6a689e8b301336e48e801e47529db77ddf764e7aa065a3ea5",
+    "dev/README.md": "b6af6cb9fbd1d8967d2b70361a4c170bf228a90ff6fe752c5a33c24ed0463330",
+    "dev/agentic-context.yml": "9913081d2abed3a7659d4418a6e7dcbf5b5108638ad115f59cee613bc72702bb",
+    "dev/architecture/README.md": "b52076e9c154785198ebf8318c7a3ebf8f6bc441029ed48252a25c523b8a9177",
+    "dev/architecture/data-package-patterns.md": "442ccc74b3c761e86dccaf8c21d4dbecae318996026a591c80f01be9e2f4f522",
+    "dev/architecture/fluvgeo-consumers.md": "42f4f2599fbc77a7afc4823f26c514b588b5c74013a664f3f67780fd289135e5",
+    "dev/architecture/regional-curve-domain.md": "17975ef90ffc5bcc748a823ccf1025229937df2ed96b057d85a7cf84a072f64d",
+    "dev/checkpoints/README.md": "211e6c32ff55612a7a2293cf1b4a415ba5bb32060d43fe0ab527490839aaab76",
+    "dev/checkpoints/archive/README.md": "fc7cb5ed918101673dc2a83beb46880dc6cecbf899f6e0faa9aa39a8e864e565",
+    "dev/checkpoints/current/README.md": "603d58fd7587e4e44e37f392086782fc923c114c43bdbbb6d0d6d1c763073e06",
+    "dev/checkpoints/template.md": "2592e75635e3d9d79636965737dd26048e13cf6d2def42252642b884330a16b5",
+    "dev/decisions/README.md": "5af5522f66e95a2e1b083626523ff1c576e54608e011cd08c78f99d84be0ebaa",
+    "dev/decisions/template.md": "59de4648320aa562a8a10fa11d65a6cda9eb447952b5ad7fe8195fafe861ad15",
+    "dev/features/README.md": "5876f8e3e0ff23bd27a3a012b7aa37891db366c1f11c677a541ee66b955e1a91",
+    "dev/features/curve-comparison.md": "b2adfb4bd782a71434f86f0065e62a9d547530fbe1e54e7c85b660a39716535f",
+    "dev/features/curve-compilation.md": "1b2f020f5dc8630b751f115484ae6ba5261194d7a9ebf7bc9edf7bc6345f4151",
+    "dev/features/drainage-area-limits.md": "46d82a88f7980e1ca7dc661f4d0be08b30025efed6fa085092455ba14f37a6e2",
+    "dev/features/region-geometry.md": "52a300dea0abdc74f674b5ef77c5fd25cd0fa03f1e7938920926a08fb92c2dd7",
+    "dev/features/study-provenance.md": "10d959596a9efdfd3ab8a3a026db05bc5fa21184b1318976e4758fc7aeb52d0b",
+    "dev/goals/README.md": "651aa412050fdec8be2f9672e151e09ce2db502aca193b2cb5652c8588d5c94f",
+    "dev/goals/project-purpose.md": "be9f9a1e3dd61fdf7bbf00d0530d0fde46a903394f5930e4b029c186785243c1",
+    "dev/governance/README.md": "35e63fe14fa4e5f7958ba4cd39bcb305ada1b512a101ef34b0e7de33ebb97af4",
+    "dev/governance/artifact-lifecycle.md": "67f449cdc70bdd6b43f3eee92307542f5136efadb4311ce96dc223a364274c4b",
+    "dev/schemas/README.md": "77d639aea73def701ea468ad3958114be6bbd2059c4bc935585fdce835e47541",
+    "dev/schemas/calculation-interface.md": "a176377c373ec68633a6ddff52ab3ca482252de200cdfc5dc60151c487db76c7",
+    "dev/schemas/checkpoint.md": "bdeb2801ca62adbf05c52fcd146145186438dbe36ad3274a6dec72f46b389211",
+    "dev/schemas/curve-metadata.md": "74c81a5ab00fdbafd4508a38e1677c4c1bee024bde2114b8e3dfbef4581946a6",
+    "dev/schemas/region-polygons.md": "9486c869f073d96a72b857d7a8f1f15ab7428af164c24a017b2362ab553c8328",
+    "dev/scripts/README.md": "298d509b241efee9abc5f279da56d9f4f8ed2921b223ebc92fc915651198f92b",
+    "dev/workflows/README.md": "8f2ca7e3f282d3499bd50f84e3713420cf698b5e2fa412e295081b0b9bfdf1d8",
+    "dev/workflows/complete-development-task.md": "e38e9b4153786881c3302590637731b89db58ebe40024fe60d76c7403cceab27",
+    "dev/workflows/conversational-onboarding.md": "90de9469586a688a43ca52e7f7853f5ecd9db551a867e6ea5b2061e4dcf7363f",
+    "dev/workflows/curate-regional-curves.md": "d839599796f2bf865864f6a72be842ca7d563c533f4278dae36968eef2ba938b",
+    "dev/workflows/maintain-specification-consistency.md": "13f0b8fe4e4306adc29f2fea9cfb87b4822275589c1c40e4387862ce8efda3db",
+    "dev/workflows/r-package-development.md": "7a8506e7b8953b77bbe4d65f7d1295871ab49fd6ea43327ec3a9f0f22703644f",
+    "dev/workflows/update-agentic-context.md": "327c8d687af8f5fe3d5ba3e0d18cd007e392088607a73e07f4e99153fb448d17",
+    "spec-book/README.md": "f761b1ad307dc7b43a7fb23114d9ef2feef3107981d92f3df4c29b7b53a227be",
+    "spec-book/_quarto.yml": "86218788783fb3f31ce6c300a9c62dfc61dbf05c451bbca2c6aed48b9b90f67a",
+    "spec-book/book.json": "ce378fffacb79d7aa20cca520f0bacc843c2b271fb9ae1ca74a9a93b805b7023",
+    "spec-book/catalogue-filter.html": "65faf4566f2b366e7ac2b1746eace7c2062965959605a919be10924d511f69bc",
+    "spec-book/index.qmd": "7467cdd45e38b3dada1ceeec188f1fd3df81b510b8162ce7a9854c5ca65f81a5",
+    "spec-book/presentation.css": "b660f30e52a68222a431ac3ec71c495f171c4abe2f3fa98a2f67520f774eed71",
+    "spec-book/review.qmd": "844ebd223e9fff4934414f33e5c122bca2a6a39c4e4fe83ebf7c902fb3a29116",
+    "spec-book/source-links.lua": "7608d7d193a9d187195ec823cf5636082eb39a3a1d332e6478eba26906739d4e",
+    "docs/index.html": "669a651add80473f6b58d57aa30f161c7419f758ed59cbab9187f0da0e1f4b61",
+    "DESCRIPTION": "8f6324ff6fcf92e74b5cfdd130b4692a8d40cadb562b137a27f81d023f53d975"
+  },
+  "references": [],
+  "coverage": [
+    {
+      "path": "AGENTS.md",
+      "title": "Agent instructions",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-agents-md-a54ff182c7e8.html",
+      "sha256": "d54bdf241ba127f6a689e8b301336e48e801e47529db77ddf764e7aa065a3ea5",
+      "reading_group": "mixed",
+      "_row": "AGENTS.md"
+    },
+    {
+      "path": "dev/README.md",
+      "title": "The artifact framework",
+      "part": "framework",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-readme-md-e14025c0fa40.html",
+      "sha256": "b6af6cb9fbd1d8967d2b70361a4c170bf228a90ff6fe752c5a33c24ed0463330",
+      "reading_group": "framework",
+      "_row": "dev/README.md"
+    },
+    {
+      "path": "dev/agentic-context.yml",
+      "title": "Installed scaffold manifest",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-agentic-context-yml-d4d514f37240.html",
+      "sha256": "9913081d2abed3a7659d4418a6e7dcbf5b5108638ad115f59cee613bc72702bb",
+      "reading_group": "project",
+      "_row": "dev/agentic-context.yml"
+    },
+    {
+      "path": "dev/architecture/README.md",
+      "title": "architecture artifact conventions",
+      "part": "architecture",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-architecture-readme-md-231d927c71d3.html",
+      "sha256": "b52076e9c154785198ebf8318c7a3ebf8f6bc441029ed48252a25c523b8a9177",
+      "reading_group": "mixed",
+      "_row": "dev/architecture/README.md"
+    },
+    {
+      "path": "dev/architecture/data-package-patterns.md",
+      "title": "Established data-package patterns for RegionalCurve",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-architecture-data-package-patterns-md-e29a301613ff.html",
+      "sha256": "442ccc74b3c761e86dccaf8c21d4dbecae318996026a591c80f01be9e2f4f522",
+      "reading_group": "project",
+      "_row": "dev/architecture/data-package-patterns.md"
+    },
+    {
+      "path": "dev/architecture/fluvgeo-consumers.md",
+      "title": "How fluvgeo uses RegionalCurve",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-architecture-fluvgeo-consumers-md-232a7d2947b2.html",
+      "sha256": "42f4f2599fbc77a7afc4823f26c514b588b5c74013a664f3f67780fd289135e5",
+      "reading_group": "project",
+      "_row": "dev/architecture/fluvgeo-consumers.md"
+    },
+    {
+      "path": "dev/architecture/regional-curve-domain.md",
+      "title": "Regional-curve domain guidance",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-architecture-regional-curve-domain-md-a90b10f65f83.html",
+      "sha256": "17975ef90ffc5bcc748a823ccf1025229937df2ed96b057d85a7cf84a072f64d",
+      "reading_group": "project",
+      "_row": "dev/architecture/regional-curve-domain.md"
+    },
+    {
+      "path": "dev/checkpoints/README.md",
+      "title": "checkpoints artifact conventions",
+      "part": "continuity",
+      "role": "Resumable/historical context; follow current owners",
+      "rendered": true,
+      "page": "artifact-dev-checkpoints-readme-md-15edbe0b5757.html",
+      "sha256": "211e6c32ff55612a7a2293cf1b4a415ba5bb32060d43fe0ab527490839aaab76",
+      "reading_group": "framework",
+      "_row": "dev/checkpoints/README.md"
+    },
+    {
+      "path": "dev/checkpoints/archive/README.md",
+      "title": "archive artifact conventions",
+      "part": "continuity",
+      "role": "Resumable/historical context; follow current owners",
+      "rendered": true,
+      "page": "artifact-dev-checkpoints-archive-readme-md-e71897fa1783.html",
+      "sha256": "fc7cb5ed918101673dc2a83beb46880dc6cecbf899f6e0faa9aa39a8e864e565",
+      "reading_group": "framework",
+      "_row": "dev/checkpoints/archive/README.md"
+    },
+    {
+      "path": "dev/checkpoints/current/README.md",
+      "title": "current artifact conventions",
+      "part": "continuity",
+      "role": "Resumable/historical context; follow current owners",
+      "rendered": true,
+      "page": "artifact-dev-checkpoints-current-readme-md-0ba8fcb98135.html",
+      "sha256": "603d58fd7587e4e44e37f392086782fc923c114c43bdbbb6d0d6d1c763073e06",
+      "reading_group": "framework",
+      "_row": "dev/checkpoints/current/README.md"
+    },
+    {
+      "path": "dev/checkpoints/template.md",
+      "title": "Checkpoint: Short task name",
+      "part": "reference",
+      "role": "Template; not an accepted project decision",
+      "rendered": true,
+      "page": "artifact-dev-checkpoints-template-md-ce7760ab80c5.html",
+      "sha256": "2592e75635e3d9d79636965737dd26048e13cf6d2def42252642b884330a16b5",
+      "reading_group": "framework",
+      "_row": "dev/checkpoints/template.md"
+    },
+    {
+      "path": "dev/decisions/README.md",
+      "title": "decisions artifact conventions",
+      "part": "decisions",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-decisions-readme-md-7b9b778edd39.html",
+      "sha256": "5af5522f66e95a2e1b083626523ff1c576e54608e011cd08c78f99d84be0ebaa",
+      "reading_group": "mixed",
+      "_row": "dev/decisions/README.md"
+    },
+    {
+      "path": "dev/decisions/template.md",
+      "title": "ADR-NNNN: Title",
+      "part": "reference",
+      "role": "Template; not an accepted project decision",
+      "rendered": true,
+      "page": "artifact-dev-decisions-template-md-6fa85850446a.html",
+      "sha256": "59de4648320aa562a8a10fa11d65a6cda9eb447952b5ad7fe8195fafe861ad15",
+      "reading_group": "framework",
+      "_row": "dev/decisions/template.md"
+    },
+    {
+      "path": "dev/features/README.md",
+      "title": "features artifact conventions",
+      "part": "intent",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-features-readme-md-45d4670c379d.html",
+      "sha256": "5876f8e3e0ff23bd27a3a012b7aa37891db366c1f11c677a541ee66b955e1a91",
+      "reading_group": "mixed",
+      "_row": "dev/features/README.md"
+    },
+    {
+      "path": "dev/features/curve-comparison.md",
+      "title": "Curve comparison and plot interpretation",
+      "part": "intent",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-features-curve-comparison-md-ce182c5b0d35.html",
+      "sha256": "b2adfb4bd782a71434f86f0065e62a9d547530fbe1e54e7c85b660a39716535f",
+      "reading_group": "project",
+      "_row": "dev/features/curve-comparison.md"
+    },
+    {
+      "path": "dev/features/curve-compilation.md",
+      "title": "Faithful compilation and retrieval of published curves",
+      "part": "intent",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-features-curve-compilation-md-8dda7de25ffb.html",
+      "sha256": "1b2f020f5dc8630b751f115484ae6ba5261194d7a9ebf7bc9edf7bc6345f4151",
+      "reading_group": "project",
+      "_row": "dev/features/curve-compilation.md"
+    },
+    {
+      "path": "dev/features/drainage-area-limits.md",
+      "title": "Drainage area limits and downstream outputs",
+      "part": "intent",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-features-drainage-area-limits-md-485f854775ca.html",
+      "sha256": "46d82a88f7980e1ca7dc661f4d0be08b30025efed6fa085092455ba14f37a6e2",
+      "reading_group": "project",
+      "_row": "dev/features/drainage-area-limits.md"
+    },
+    {
+      "path": "dev/features/region-geometry.md",
+      "title": "Region geometry and spatial retrieval",
+      "part": "intent",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-features-region-geometry-md-24b8483feac0.html",
+      "sha256": "52a300dea0abdc74f674b5ef77c5fd25cd0fa03f1e7938920926a08fb92c2dd7",
+      "reading_group": "project",
+      "_row": "dev/features/region-geometry.md"
+    },
+    {
+      "path": "dev/features/study-provenance.md",
+      "title": "Study provenance and informed application",
+      "part": "intent",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-features-study-provenance-md-96eb8f18456f.html",
+      "sha256": "10d959596a9efdfd3ab8a3a026db05bc5fa21184b1318976e4758fc7aeb52d0b",
+      "reading_group": "project",
+      "_row": "dev/features/study-provenance.md"
+    },
+    {
+      "path": "dev/goals/README.md",
+      "title": "goals artifact conventions",
+      "part": "intent",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-goals-readme-md-5c92c8f0c939.html",
+      "sha256": "651aa412050fdec8be2f9672e151e09ce2db502aca193b2cb5652c8588d5c94f",
+      "reading_group": "mixed",
+      "_row": "dev/goals/README.md"
+    },
+    {
+      "path": "dev/goals/project-purpose.md",
+      "title": "RegionalCurve purpose and requirements",
+      "part": "intent",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-goals-project-purpose-md-3bf502bb0895.html",
+      "sha256": "be9f9a1e3dd61fdf7bbf00d0530d0fde46a903394f5930e4b029c186785243c1",
+      "reading_group": "project",
+      "_row": "dev/goals/project-purpose.md"
+    },
+    {
+      "path": "dev/governance/README.md",
+      "title": "governance artifact conventions",
+      "part": "governance",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-governance-readme-md-9459f8a4e75b.html",
+      "sha256": "35e63fe14fa4e5f7958ba4cd39bcb305ada1b512a101ef34b0e7de33ebb97af4",
+      "reading_group": "framework",
+      "_row": "dev/governance/README.md"
+    },
+    {
+      "path": "dev/governance/artifact-lifecycle.md",
+      "title": "Agentic-context artifact authority and lifecycle",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-governance-artifact-lifecycle-md-edba5d2742e2.html",
+      "sha256": "67f449cdc70bdd6b43f3eee92307542f5136efadb4311ce96dc223a364274c4b",
+      "reading_group": "mixed",
+      "_row": "dev/governance/artifact-lifecycle.md"
+    },
+    {
+      "path": "dev/schemas/README.md",
+      "title": "schemas artifact conventions",
+      "part": "architecture",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-schemas-readme-md-443593e1f6cc.html",
+      "sha256": "77d639aea73def701ea468ad3958114be6bbd2059c4bc935585fdce835e47541",
+      "reading_group": "mixed",
+      "_row": "dev/schemas/README.md"
+    },
+    {
+      "path": "dev/schemas/calculation-interface.md",
+      "title": "Calculation and selection interface",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-schemas-calculation-interface-md-38c786a7b032.html",
+      "sha256": "a176377c373ec68633a6ddff52ab3ca482252de200cdfc5dc60151c487db76c7",
+      "reading_group": "project",
+      "_row": "dev/schemas/calculation-interface.md"
+    },
+    {
+      "path": "dev/schemas/checkpoint.md",
+      "title": "Checkpoint schema",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-schemas-checkpoint-md-121f6ecbca53.html",
+      "sha256": "bdeb2801ca62adbf05c52fcd146145186438dbe36ad3274a6dec72f46b389211",
+      "reading_group": "framework",
+      "_row": "dev/schemas/checkpoint.md"
+    },
+    {
+      "path": "dev/schemas/curve-metadata.md",
+      "title": "Minimal curve metadata contract",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-schemas-curve-metadata-md-7db92038ce37.html",
+      "sha256": "74c81a5ab00fdbafd4508a38e1677c4c1bee024bde2114b8e3dfbef4581946a6",
+      "reading_group": "project",
+      "_row": "dev/schemas/curve-metadata.md"
+    },
+    {
+      "path": "dev/schemas/region-polygons.md",
+      "title": "Polygon regions and spatial lookup",
+      "part": "architecture",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-schemas-region-polygons-md-7c8fa8d776e6.html",
+      "sha256": "9486c869f073d96a72b857d7a8f1f15ab7428af164c24a017b2362ab553c8328",
+      "reading_group": "project",
+      "_row": "dev/schemas/region-polygons.md"
+    },
+    {
+      "path": "dev/scripts/README.md",
+      "title": "scripts artifact conventions",
+      "part": "reference",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-scripts-readme-md-8a962f64929a.html",
+      "sha256": "298d509b241efee9abc5f279da56d9f4f8ed2921b223ebc92fc915651198f92b",
+      "reading_group": "framework",
+      "_row": "dev/scripts/README.md"
+    },
+    {
+      "path": "dev/workflows/README.md",
+      "title": "workflows artifact conventions",
+      "part": "governance",
+      "role": "Artifact convention or directory index",
+      "rendered": true,
+      "page": "artifact-dev-workflows-readme-md-2d675b8734f3.html",
+      "sha256": "8f2ca7e3f282d3499bd50f84e3713420cf698b5e2fa412e295081b0b9bfdf1d8",
+      "reading_group": "mixed",
+      "_row": "dev/workflows/README.md"
+    },
+    {
+      "path": "dev/workflows/complete-development-task.md",
+      "title": "Complete a development task",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-workflows-complete-development-task-md-7ca505f3f194.html",
+      "sha256": "e38e9b4153786881c3302590637731b89db58ebe40024fe60d76c7403cceab27",
+      "reading_group": "mixed",
+      "_row": "dev/workflows/complete-development-task.md"
+    },
+    {
+      "path": "dev/workflows/conversational-onboarding.md",
+      "title": "Document requirements through conversation before implementation",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-workflows-conversational-onboarding-md-f30e3fe77e05.html",
+      "sha256": "90de9469586a688a43ca52e7f7853f5ecd9db551a867e6ea5b2061e4dcf7363f",
+      "reading_group": "mixed",
+      "_row": "dev/workflows/conversational-onboarding.md"
+    },
+    {
+      "path": "dev/workflows/curate-regional-curves.md",
+      "title": "Curate a published regional curve",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-workflows-curate-regional-curves-md-c18cd299a8e9.html",
+      "sha256": "d839599796f2bf865864f6a72be842ca7d563c533f4278dae36968eef2ba938b",
+      "reading_group": "project",
+      "_row": "dev/workflows/curate-regional-curves.md"
+    },
+    {
+      "path": "dev/workflows/maintain-specification-consistency.md",
+      "title": "Consolidate decisions and keep the specification consistent",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-workflows-maintain-specification-consistency-md-b27daf0db3e7.html",
+      "sha256": "13f0b8fe4e4306adc29f2fea9cfb87b4822275589c1c40e4387862ce8efda3db",
+      "reading_group": "framework",
+      "_row": "dev/workflows/maintain-specification-consistency.md"
+    },
+    {
+      "path": "dev/workflows/r-package-development.md",
+      "title": "R package development",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-workflows-r-package-development-md-335aaa6bd4bb.html",
+      "sha256": "7a8506e7b8953b77bbe4d65f7d1295871ab49fd6ea43327ec3a9f0f22703644f",
+      "reading_group": "mixed",
+      "_row": "dev/workflows/r-package-development.md"
+    },
+    {
+      "path": "dev/workflows/update-agentic-context.md",
+      "title": "Update an existing reproducibleai scaffold",
+      "part": "governance",
+      "role": "Consult the source's explicit status; inclusion implies no acceptance or conformance",
+      "rendered": true,
+      "page": "artifact-dev-workflows-update-agentic-context-md-3f01b13bf438.html",
+      "sha256": "327c8d687af8f5fe3d5ba3e0d18cd007e392088607a73e07f4e99153fb448d17",
+      "reading_group": "framework",
+      "_row": "dev/workflows/update-agentic-context.md"
+    }
+  ],
+  "checks": {
+    "rendered_html_pages": 45,
+    "checked_local_references": 3734,
+    "inputs_unchanged": true,
+    "unbundled_external_references": 0
+  },
+  "presentation_schema": 3,
+  "source_provenance": {
+    "AGENTS.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "framework_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/agentic-context.yml": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/architecture/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/architecture/data-package-patterns.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/architecture/fluvgeo-consumers.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/architecture/regional-curve-domain.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/checkpoints/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/checkpoints/archive/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/checkpoints/current/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/checkpoints/template.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/decisions/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/decisions/template.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/features/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/features/curve-comparison.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/features/curve-compilation.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/features/drainage-area-limits.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/features/region-geometry.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/features/study-provenance.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/goals/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/goals/project-purpose.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/governance/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/governance/artifact-lifecycle.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/schemas/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/schemas/calculation-interface.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/schemas/checkpoint.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/schemas/curve-metadata.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/schemas/region-polygons.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/scripts/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/workflows/README.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/workflows/complete-development-task.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/workflows/conversational-onboarding.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "framework_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/workflows/curate-regional-curves.md": {
+      "assessment": "unclassified",
+      "summary": "Source provenance unclassified; not recorded as seeded.",
+      "comparison": "unassessed",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": {},
+      "reason": "No seed record.",
+      "regions": [],
+      "markers": []
+    },
+    "dev/workflows/maintain-specification-consistency.md": {
+      "assessment": "recorded",
+      "summary": "Source compared with a framework baseline; origin unclassified.",
+      "comparison": "matches",
+      "origin": "unclassified",
+      "whole_frame": "none",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "local_with_framework_baseline",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/workflows/r-package-development.md": {
+      "assessment": "recorded",
+      "summary": "Framework-linked source; text differs from baseline.",
+      "comparison": "differs",
+      "origin": "framework_seed",
+      "whole_frame": "local_changes",
+      "recorded_disposition": "local_variation",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "recorded_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    },
+    "dev/workflows/update-agentic-context.md": {
+      "assessment": "recorded",
+      "summary": "Framework seed record; text matches baseline.",
+      "comparison": "matches",
+      "origin": "framework_seed",
+      "whole_frame": "matches",
+      "recorded_disposition": "adopted",
+      "reason": "Current text compared with the recorded upstream hash; this is not acceptance evidence.",
+      "regions": [],
+      "markers": [],
+      "recorded_origin": "framework_seed",
+      "baseline_generation": "sha256-7f228813351a1714df1e8f6847f2ae5381bfc1dc72f0d7b1d66eafdff8a065de"
+    }
+  },
+  "presentation_assessments": [
+    {
+      "path": "AGENTS.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/agentic-context.yml",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/architecture/data-package-patterns.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/architecture/fluvgeo-consumers.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/architecture/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/architecture/regional-curve-domain.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/checkpoints/archive/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    },
+    {
+      "path": "dev/checkpoints/current/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    },
+    {
+      "path": "dev/checkpoints/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    },
+    {
+      "path": "dev/checkpoints/template.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    },
+    {
+      "path": "dev/decisions/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    },
+    {
+      "path": "dev/decisions/template.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    },
+    {
+      "path": "dev/features/curve-comparison.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/features/curve-compilation.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/features/drainage-area-limits.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/features/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/features/region-geometry.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/features/study-provenance.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/goals/project-purpose.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/goals/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/governance/artifact-lifecycle.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    },
+    {
+      "path": "dev/governance/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    },
+    {
+      "path": "dev/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    },
+    {
+      "path": "dev/schemas/calculation-interface.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/schemas/checkpoint.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    },
+    {
+      "path": "dev/schemas/curve-metadata.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/schemas/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/schemas/region-polygons.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/scripts/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    },
+    {
+      "path": "dev/workflows/complete-development-task.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    },
+    {
+      "path": "dev/workflows/conversational-onboarding.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    },
+    {
+      "path": "dev/workflows/curate-regional-curves.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/workflows/maintain-specification-consistency.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "none"
+    },
+    {
+      "path": "dev/workflows/r-package-development.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/workflows/README.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "local_changes"
+    },
+    {
+      "path": "dev/workflows/update-agentic-context.md",
+      "region_framing": "unsegmented",
+      "whole_framing": "matches"
+    }
+  ],
+  "navigation": {
+    "groups": ["mixed", "framework", "project", "mixed", "project", "project", "project", "framework", "framework", "framework", "framework", "mixed", "framework", "mixed", "project", "project", "project", "project", "project", "mixed", "project", "framework", "mixed", "mixed", "project", "framework", "project", "project", "framework", "mixed", "mixed", "mixed", "project", "framework", "mixed", "framework"],
+    "ordered": {
+      "intent": [21, 15, 16, 17, 18, 19, 20, 14],
+      "architecture": [3, 5, 6, 7, 25, 27, 28, 4, 24, 26],
+      "decisions": 12,
+      "governance": [33, 1, 23, 30, 31, 32, 35, 22, 34, 36],
+      "continuity": [8, 9, 10],
+      "reference": [11, 13, 29]
+    },
+    "chapters": [
+      "index.qmd",
+      "review.qmd",
+      "artifact-dev-readme-md-e14025c0fa40.qmd",
+      {
+        "part": "part-intent.qmd",
+        "chapters": [
+          "artifact-dev-goals-project-purpose-md-3bf502bb0895.qmd",
+          "artifact-dev-features-curve-comparison-md-ce182c5b0d35.qmd",
+          "artifact-dev-features-curve-compilation-md-8dda7de25ffb.qmd",
+          "artifact-dev-features-drainage-area-limits-md-485f854775ca.qmd",
+          "artifact-dev-features-region-geometry-md-24b8483feac0.qmd",
+          "artifact-dev-features-study-provenance-md-96eb8f18456f.qmd",
+          "artifact-dev-goals-readme-md-5c92c8f0c939.qmd",
+          "artifact-dev-features-readme-md-45d4670c379d.qmd"
+        ]
+      },
+      {
+        "part": "part-architecture.qmd",
+        "chapters": [
+          "artifact-dev-agentic-context-yml-d4d514f37240.qmd",
+          "artifact-dev-architecture-data-package-patterns-md-e29a301613ff.qmd",
+          "artifact-dev-architecture-fluvgeo-consumers-md-232a7d2947b2.qmd",
+          "artifact-dev-architecture-regional-curve-domain-md-a90b10f65f83.qmd",
+          "artifact-dev-schemas-calculation-interface-md-38c786a7b032.qmd",
+          "artifact-dev-schemas-curve-metadata-md-7db92038ce37.qmd",
+          "artifact-dev-schemas-region-polygons-md-7c8fa8d776e6.qmd",
+          "artifact-dev-architecture-readme-md-231d927c71d3.qmd",
+          "artifact-dev-schemas-readme-md-443593e1f6cc.qmd",
+          "artifact-dev-schemas-checkpoint-md-121f6ecbca53.qmd"
+        ]
+      },
+      {
+        "part": "part-decisions.qmd",
+        "chapters": [
+          "artifact-dev-decisions-readme-md-7b9b778edd39.qmd"
+        ]
+      },
+      {
+        "part": "part-governance.qmd",
+        "chapters": [
+          "artifact-dev-workflows-curate-regional-curves-md-c18cd299a8e9.qmd",
+          "artifact-agents-md-a54ff182c7e8.qmd",
+          "artifact-dev-governance-artifact-lifecycle-md-edba5d2742e2.qmd",
+          "artifact-dev-workflows-readme-md-2d675b8734f3.qmd",
+          "artifact-dev-workflows-complete-development-task-md-7ca505f3f194.qmd",
+          "artifact-dev-workflows-conversational-onboarding-md-f30e3fe77e05.qmd",
+          "artifact-dev-workflows-r-package-development-md-335aaa6bd4bb.qmd",
+          "artifact-dev-governance-readme-md-9459f8a4e75b.qmd",
+          "artifact-dev-workflows-maintain-specification-consistency-md-b27daf0db3e7.qmd",
+          "artifact-dev-workflows-update-agentic-context-md-3f01b13bf438.qmd"
+        ]
+      },
+      {
+        "part": "part-continuity.qmd",
+        "chapters": [
+          "artifact-dev-checkpoints-readme-md-15edbe0b5757.qmd",
+          "artifact-dev-checkpoints-archive-readme-md-e71897fa1783.qmd",
+          "artifact-dev-checkpoints-current-readme-md-0ba8fcb98135.qmd"
+        ]
+      },
+      {
+        "part": "part-reference.qmd",
+        "chapters": [
+          "artifact-dev-checkpoints-template-md-ce7760ab80c5.qmd",
+          "artifact-dev-decisions-template-md-6fa85850446a.qmd",
+          "artifact-dev-scripts-readme-md-8a962f64929a.qmd"
+        ]
+      },
+      "catalogue.qmd"
+    ],
+    "contents": [
+      {
+        "section": "Start here",
+        "contents": [
+          "index.qmd",
+          "review.qmd",
+          "artifact-dev-readme-md-e14025c0fa40.qmd"
+        ]
+      },
+      {
+        "section": "Specification",
+        "contents": [
+          {
+            "section": "Purpose & requirements",
+            "contents": [
+              {
+                "text": "Overview",
+                "href": "part-intent.qmd"
+              },
+              {
+                "section": "Project documents",
+                "contents": [
+                  "artifact-dev-goals-project-purpose-md-3bf502bb0895.qmd",
+                  "artifact-dev-features-curve-comparison-md-ce182c5b0d35.qmd",
+                  "artifact-dev-features-curve-compilation-md-8dda7de25ffb.qmd",
+                  "artifact-dev-features-drainage-area-limits-md-485f854775ca.qmd",
+                  "artifact-dev-features-region-geometry-md-24b8483feac0.qmd",
+                  "artifact-dev-features-study-provenance-md-96eb8f18456f.qmd"
+                ]
+              },
+              {
+                "section": "Mixed documents",
+                "contents": [
+                  "artifact-dev-goals-readme-md-5c92c8f0c939.qmd",
+                  "artifact-dev-features-readme-md-45d4670c379d.qmd"
+                ]
+              }
+            ]
+          },
+          {
+            "section": "Architecture & contracts",
+            "contents": [
+              {
+                "text": "Overview",
+                "href": "part-architecture.qmd"
+              },
+              {
+                "section": "Project documents",
+                "contents": [
+                  "artifact-dev-agentic-context-yml-d4d514f37240.qmd",
+                  "artifact-dev-architecture-data-package-patterns-md-e29a301613ff.qmd",
+                  "artifact-dev-architecture-fluvgeo-consumers-md-232a7d2947b2.qmd",
+                  "artifact-dev-architecture-regional-curve-domain-md-a90b10f65f83.qmd",
+                  "artifact-dev-schemas-calculation-interface-md-38c786a7b032.qmd",
+                  "artifact-dev-schemas-curve-metadata-md-7db92038ce37.qmd",
+                  "artifact-dev-schemas-region-polygons-md-7c8fa8d776e6.qmd"
+                ]
+              },
+              {
+                "section": "Mixed documents",
+                "contents": [
+                  "artifact-dev-architecture-readme-md-231d927c71d3.qmd",
+                  "artifact-dev-schemas-readme-md-443593e1f6cc.qmd"
+                ]
+              },
+              {
+                "section": "Framework",
+                "contents": [
+                  "artifact-dev-schemas-checkpoint-md-121f6ecbca53.qmd"
+                ]
+              }
+            ]
+          },
+          {
+            "section": "Decisions & rationale",
+            "contents": [
+              {
+                "text": "Overview",
+                "href": "part-decisions.qmd"
+              },
+              {
+                "section": "Mixed documents",
+                "contents": [
+                  "artifact-dev-decisions-readme-md-7b9b778edd39.qmd"
+                ]
+              }
+            ]
+          },
+          {
+            "section": "Governance & workflows",
+            "contents": [
+              {
+                "text": "Overview",
+                "href": "part-governance.qmd"
+              },
+              {
+                "section": "Project documents",
+                "contents": [
+                  "artifact-dev-workflows-curate-regional-curves-md-c18cd299a8e9.qmd"
+                ]
+              },
+              {
+                "section": "Mixed documents",
+                "contents": [
+                  "artifact-agents-md-a54ff182c7e8.qmd",
+                  "artifact-dev-governance-artifact-lifecycle-md-edba5d2742e2.qmd",
+                  "artifact-dev-workflows-readme-md-2d675b8734f3.qmd",
+                  "artifact-dev-workflows-complete-development-task-md-7ca505f3f194.qmd",
+                  "artifact-dev-workflows-conversational-onboarding-md-f30e3fe77e05.qmd",
+                  "artifact-dev-workflows-r-package-development-md-335aaa6bd4bb.qmd"
+                ]
+              },
+              {
+                "section": "Framework",
+                "contents": [
+                  "artifact-dev-governance-readme-md-9459f8a4e75b.qmd",
+                  "artifact-dev-workflows-maintain-specification-consistency-md-b27daf0db3e7.qmd",
+                  "artifact-dev-workflows-update-agentic-context-md-3f01b13bf438.qmd"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "Reference",
+        "contents": [
+          {
+            "section": "Work in progress",
+            "contents": [
+              {
+                "text": "Overview",
+                "href": "part-continuity.qmd"
+              },
+              {
+                "section": "Framework",
+                "contents": [
+                  "artifact-dev-checkpoints-readme-md-15edbe0b5757.qmd",
+                  "artifact-dev-checkpoints-archive-readme-md-e71897fa1783.qmd",
+                  "artifact-dev-checkpoints-current-readme-md-0ba8fcb98135.qmd"
+                ]
+              }
+            ]
+          },
+          {
+            "section": "Templates & tools",
+            "contents": [
+              {
+                "text": "Overview",
+                "href": "part-reference.qmd"
+              },
+              {
+                "section": "Framework",
+                "contents": [
+                  "artifact-dev-checkpoints-template-md-ce7760ab80c5.qmd",
+                  "artifact-dev-decisions-template-md-6fa85850446a.qmd",
+                  "artifact-dev-scripts-readme-md-8a962f64929a.qmd"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "text": "Find",
+        "href": "catalogue.qmd"
+      }
+    ]
+  },
+  "package_site": {
+    "path": "docs/index.html",
+    "label": "Package site",
+    "href": "../index.html"
+  },
+  "output_hashes": {
+    "artifact-agents-md-a54ff182c7e8.html": "096b4c593045695df6f462e658195eacc243ecc509e1bae166106328d58df91e",
+    "artifact-dev-agentic-context-yml-d4d514f37240.html": "ce40aca1d7bf601925c0d743cb900b36b3407c5aab2591c83dd552e98647b682",
+    "artifact-dev-architecture-data-package-patterns-md-e29a301613ff.html": "fb0c732d67da0b8121e77acc1d66a768a1a37a61c4847d03b60ad74b9a8cbc78",
+    "artifact-dev-architecture-fluvgeo-consumers-md-232a7d2947b2.html": "ec670b3b43c292a4765393881579a9a0529528c43077cd5d5633a550d310810e",
+    "artifact-dev-architecture-readme-md-231d927c71d3.html": "cec5f5a7d94aa1a82145738b8ed417e12fab8c24eb517c8aac725975be496848",
+    "artifact-dev-architecture-regional-curve-domain-md-a90b10f65f83.html": "e8cc4f716afb8dfe695dab86c85ff50d75097cd5109832a724733131c9d6642a",
+    "artifact-dev-checkpoints-archive-readme-md-e71897fa1783.html": "33c445fe1cc6b850fbb046293b4796e70e94ba71d6b730685b6c8fc994e56c36",
+    "artifact-dev-checkpoints-current-readme-md-0ba8fcb98135.html": "ea2516d8c79de6c3d6c2191688a4237d02fd774e2ddc9b8a4e7b6823c7787465",
+    "artifact-dev-checkpoints-readme-md-15edbe0b5757.html": "045052eb1d3530cf32523b2ca253759ac8196a14949462e9fbcb74ebad50b5c9",
+    "artifact-dev-checkpoints-template-md-ce7760ab80c5.html": "cbc69cf1f508a8967e38310b0feadf6ce52b6d4d0e5749f8e2c2bb3cdc30048a",
+    "artifact-dev-decisions-readme-md-7b9b778edd39.html": "19c7e29ba7bb079ff41203bb5df7df719d7e959a59167e8fe98d7450dee6da93",
+    "artifact-dev-decisions-template-md-6fa85850446a.html": "54bb19806fff166ee6d9a92c8baae573ffd872901b271b6fc45f04a33b3eab1c",
+    "artifact-dev-features-curve-comparison-md-ce182c5b0d35.html": "b9d0b59b101f8e2252fe3b50c188c9ac2fc91d9743e99d6cc65632aa7392a729",
+    "artifact-dev-features-curve-compilation-md-8dda7de25ffb.html": "72c67ddc82bc7e31a707dedf1c2afa684f4d43e917329864b562731db569cc35",
+    "artifact-dev-features-drainage-area-limits-md-485f854775ca.html": "d81a24c3df0f2678103f26f764d643714c74d0bcc471b7d04463bf54ce03a7dc",
+    "artifact-dev-features-readme-md-45d4670c379d.html": "80f0d48f1c74e31b0abde9f34cd2a60ef0f7b8d19ed3ccd424ff709623763617",
+    "artifact-dev-features-region-geometry-md-24b8483feac0.html": "b224ee0606e893e9ff6226c2b5df2c6bbf6d532e1eca3080fecd2888f6b9874e",
+    "artifact-dev-features-study-provenance-md-96eb8f18456f.html": "72101ff8846dfc541c39da836c1ffc9463b74db08256cac048ebc347891c24bc",
+    "artifact-dev-goals-project-purpose-md-3bf502bb0895.html": "0e747f759b42fc915cf22e63d96116c772c1b340cdfc70f9ca40a155641de03f",
+    "artifact-dev-goals-readme-md-5c92c8f0c939.html": "11cceeb9eaa125d7f58e04f9faa29fbc89afb7de0d49039c1fc08473d2a6c601",
+    "artifact-dev-governance-artifact-lifecycle-md-edba5d2742e2.html": "1fa05608da05c4b30cafe7c6a7cd257493017fca51c69abf82d35d87e5757e0a",
+    "artifact-dev-governance-readme-md-9459f8a4e75b.html": "234717ad12a23b7fd052dea6d939a3647b13482821fa94e97ad8a2203ac9b8b6",
+    "artifact-dev-readme-md-e14025c0fa40.html": "bee9a7c0564845e236dc8ece5749cf1ad301bd14da07786f4107d1e9ab89fbb6",
+    "artifact-dev-schemas-calculation-interface-md-38c786a7b032.html": "1b0782632067d99477a52d3d5068dde39da94fc1ef0edf2ecaf675fe70c578c8",
+    "artifact-dev-schemas-checkpoint-md-121f6ecbca53.html": "bf74dfc7271790ad2ac058de04f8ffb56778e7bfaeae45daf65cdfce61503063",
+    "artifact-dev-schemas-curve-metadata-md-7db92038ce37.html": "6e3be116ae1361251945cbe65644262cfefdd8a829ddc0a51197cc1c73e6c4db",
+    "artifact-dev-schemas-readme-md-443593e1f6cc.html": "70ea7e52b89db30a84aa5a33784eb8ee444d37728acfe723810376d9377978c8",
+    "artifact-dev-schemas-region-polygons-md-7c8fa8d776e6.html": "f1377fbece8c9809de1d4853901a2f96e38a69b0ef9f3629e88349200d8377fd",
+    "artifact-dev-scripts-readme-md-8a962f64929a.html": "16a6b21250a6939f74b7ebc305686c0b9162a0d057ffb1be4bfc1fc4e14f63bc",
+    "artifact-dev-workflows-complete-development-task-md-7ca505f3f194.html": "03ff16738050d9ca964e74ec9d63dd1f341757c617cfd3e605a17f086d9bfbf8",
+    "artifact-dev-workflows-conversational-onboarding-md-f30e3fe77e05.html": "aee77bbb063b41d0e1fb3517a9151dbafa6f01f9ef4647bb84c1728836250147",
+    "artifact-dev-workflows-curate-regional-curves-md-c18cd299a8e9.html": "f2bbf2248e7db6f968e85cb73ff38d191f4928ee32c24a6147cc0636fd1c5594",
+    "artifact-dev-workflows-maintain-specification-consistency-md-b27daf0db3e7.html": "5ac482f47188f8377f4ac6306328dd22626fc4aca1ddc34e01c37fbe6f53be21",
+    "artifact-dev-workflows-r-package-development-md-335aaa6bd4bb.html": "aa52e13e9c5d59491a05b92a8025ceb5733017b395987077897c758cc3d553f1",
+    "artifact-dev-workflows-readme-md-2d675b8734f3.html": "c943c6e9ff8678c2d70768ea9fe34e93c3c534a233b5e121f11548786e45309e",
+    "artifact-dev-workflows-update-agentic-context-md-3f01b13bf438.html": "a8967d9fc88f8e144a3d33bb03dca8d108e1ed9c3c8cfb308b7c2b5e9ee5e226",
+    "catalogue.html": "39677f022ace3137ae6c89cd53c530c4912deeaadd5309f8785fe45503d47ec3",
+    "index.html": "bfdd2176606fa3b6e0408c22f7fa91864fc17a907e29aa5e5b89cbe323fdc950",
+    "part-architecture.html": "ae9ab8982669d7052e53562dd8ed42ca8569095f7d1619455b6ee826a2d8e4b5",
+    "part-continuity.html": "bd08aa903f0525ae062986c3c506431b66a975c68604607927c47e7533d24ea4",
+    "part-decisions.html": "572da2a45cbde5e2f265d9520b1e68c401d5d500f17581d9ff9c61a360f6932e",
+    "part-governance.html": "279e2ab541f74aa58fe5091d10c8a1d73f8d8ed0aa9e6c52a3ad76d0e2d52e46",
+    "part-intent.html": "2b34b51c7cdc9bfc32c9d3b8469425979b5cf4591e01eff3c6a23965da8da242",
+    "part-reference.html": "818858a7733961e370f288708af30876b427eaec99051162a749712e35597194",
+    "presentation.css": "b660f30e52a68222a431ac3ec71c495f171c4abe2f3fa98a2f67520f774eed71",
+    "preview-inputs.json": "5d4538584dd92cb18c65f560f611b7481f519d20d40c7570c7a45e7b0cf8d224",
+    "review.html": "4b74819933f68c21b0987b4e633f4589eb9e4af1f33208a2ef40e2a47aa800ec",
+    "search.json": "3a94132177c9324fd5c9569b87f22cf513804dbcca576bc53be496d2ffec1e06",
+    "site_libs/bootstrap/bootstrap-f37043fca5f9b6498928b04d5d352ac5.min.css": "588ecb81035fe0d2edf73fb793df0fce1ba309a9fd556fa3718f1eb02cde6cf4",
+    "site_libs/bootstrap/bootstrap-icons.css": "01253947f506e030589e4f33fc7ec7ccdfb9505e2e596dedf16445f12e243c0a",
+    "site_libs/bootstrap/bootstrap-icons.woff": "f55513b7b591cb84a3b87ff0e34ea24d4831d6fedc22e54b911ca64b5b544a15",
+    "site_libs/bootstrap/bootstrap.min.js": "d2ea6c1e0cabca20d18e924b25a1cd0187c38ba7c33f60ab06e1b0402b9bcdb5",
+    "site_libs/clipboard/clipboard.min.js": "e17a1d816e13c0826e0ed7febfabc3277f45571234bde0bf9120829a7169edc9",
+    "site_libs/quarto-html/anchor.min.js": "69098e105d990f834cff1b7886d873444228ff63c590e5ff834d568f1115ed8b",
+    "site_libs/quarto-html/popper.min.js": "4d50586b184724d39ddfe0f6582861664eddd5e806e5a79e0dbaa832361414d0",
+    "site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css": "954f2fe7d16cd08d8950c5b69d9f5df61fd26d11ed45d4573eeb6c7c0800ef13",
+    "site_libs/quarto-html/quarto.js": "ff69fff180226f37a042e27a4046ca1f6d585b3e454452e27d3549161f7070fd",
+    "site_libs/quarto-html/scrollable-regions/scrollable-regions.js": "b2f956903f5b9c36742454e74d37571f96eceedad7b0b603abc9fac713cf992e",
+    "site_libs/quarto-html/tabsets/tabsets.js": "a9c226bf70e82eaf5476f619cecfb70b4446b87ce4d1634d6404b0b2ba006d15",
+    "site_libs/quarto-html/tippy.css": "5969f497d9158d7682f8219c6f13fa67269cdf5bf50a3931d95327151dee5678",
+    "site_libs/quarto-html/tippy.umd.min.js": "41181eeec6d7ba64cb9165f0e95563e34e026bde79e7c13aeec83270429b6fae",
+    "site_libs/quarto-nav/headroom.min.js": "5b80cc4165a661a3f2060d6bdb5ccff591f04c4f8e39a06c12d3c2544587cb17",
+    "site_libs/quarto-nav/quarto-nav.js": "a209dafb198d7c8e77cb398912b7225806e7b998211afa1fb269a4ef54ff56f6",
+    "sources/AGENTS.md": "d54bdf241ba127f6a689e8b301336e48e801e47529db77ddf764e7aa065a3ea5",
+    "sources/dev/README.md": "b6af6cb9fbd1d8967d2b70361a4c170bf228a90ff6fe752c5a33c24ed0463330",
+    "sources/dev/agentic-context.yml": "9913081d2abed3a7659d4418a6e7dcbf5b5108638ad115f59cee613bc72702bb",
+    "sources/dev/architecture/README.md": "b52076e9c154785198ebf8318c7a3ebf8f6bc441029ed48252a25c523b8a9177",
+    "sources/dev/architecture/data-package-patterns.md": "442ccc74b3c761e86dccaf8c21d4dbecae318996026a591c80f01be9e2f4f522",
+    "sources/dev/architecture/fluvgeo-consumers.md": "42f4f2599fbc77a7afc4823f26c514b588b5c74013a664f3f67780fd289135e5",
+    "sources/dev/architecture/regional-curve-domain.md": "17975ef90ffc5bcc748a823ccf1025229937df2ed96b057d85a7cf84a072f64d",
+    "sources/dev/checkpoints/README.md": "211e6c32ff55612a7a2293cf1b4a415ba5bb32060d43fe0ab527490839aaab76",
+    "sources/dev/checkpoints/archive/README.md": "fc7cb5ed918101673dc2a83beb46880dc6cecbf899f6e0faa9aa39a8e864e565",
+    "sources/dev/checkpoints/current/README.md": "603d58fd7587e4e44e37f392086782fc923c114c43bdbbb6d0d6d1c763073e06",
+    "sources/dev/checkpoints/template.md": "2592e75635e3d9d79636965737dd26048e13cf6d2def42252642b884330a16b5",
+    "sources/dev/decisions/README.md": "5af5522f66e95a2e1b083626523ff1c576e54608e011cd08c78f99d84be0ebaa",
+    "sources/dev/decisions/template.md": "59de4648320aa562a8a10fa11d65a6cda9eb447952b5ad7fe8195fafe861ad15",
+    "sources/dev/features/README.md": "5876f8e3e0ff23bd27a3a012b7aa37891db366c1f11c677a541ee66b955e1a91",
+    "sources/dev/features/curve-comparison.md": "b2adfb4bd782a71434f86f0065e62a9d547530fbe1e54e7c85b660a39716535f",
+    "sources/dev/features/curve-compilation.md": "1b2f020f5dc8630b751f115484ae6ba5261194d7a9ebf7bc9edf7bc6345f4151",
+    "sources/dev/features/drainage-area-limits.md": "46d82a88f7980e1ca7dc661f4d0be08b30025efed6fa085092455ba14f37a6e2",
+    "sources/dev/features/region-geometry.md": "52a300dea0abdc74f674b5ef77c5fd25cd0fa03f1e7938920926a08fb92c2dd7",
+    "sources/dev/features/study-provenance.md": "10d959596a9efdfd3ab8a3a026db05bc5fa21184b1318976e4758fc7aeb52d0b",
+    "sources/dev/goals/README.md": "651aa412050fdec8be2f9672e151e09ce2db502aca193b2cb5652c8588d5c94f",
+    "sources/dev/goals/project-purpose.md": "be9f9a1e3dd61fdf7bbf00d0530d0fde46a903394f5930e4b029c186785243c1",
+    "sources/dev/governance/README.md": "35e63fe14fa4e5f7958ba4cd39bcb305ada1b512a101ef34b0e7de33ebb97af4",
+    "sources/dev/governance/artifact-lifecycle.md": "67f449cdc70bdd6b43f3eee92307542f5136efadb4311ce96dc223a364274c4b",
+    "sources/dev/schemas/README.md": "77d639aea73def701ea468ad3958114be6bbd2059c4bc935585fdce835e47541",
+    "sources/dev/schemas/calculation-interface.md": "a176377c373ec68633a6ddff52ab3ca482252de200cdfc5dc60151c487db76c7",
+    "sources/dev/schemas/checkpoint.md": "bdeb2801ca62adbf05c52fcd146145186438dbe36ad3274a6dec72f46b389211",
+    "sources/dev/schemas/curve-metadata.md": "74c81a5ab00fdbafd4508a38e1677c4c1bee024bde2114b8e3dfbef4581946a6",
+    "sources/dev/schemas/region-polygons.md": "9486c869f073d96a72b857d7a8f1f15ab7428af164c24a017b2362ab553c8328",
+    "sources/dev/scripts/README.md": "298d509b241efee9abc5f279da56d9f4f8ed2921b223ebc92fc915651198f92b",
+    "sources/dev/workflows/README.md": "8f2ca7e3f282d3499bd50f84e3713420cf698b5e2fa412e295081b0b9bfdf1d8",
+    "sources/dev/workflows/complete-development-task.md": "e38e9b4153786881c3302590637731b89db58ebe40024fe60d76c7403cceab27",
+    "sources/dev/workflows/conversational-onboarding.md": "90de9469586a688a43ca52e7f7853f5ecd9db551a867e6ea5b2061e4dcf7363f",
+    "sources/dev/workflows/curate-regional-curves.md": "d839599796f2bf865864f6a72be842ca7d563c533f4278dae36968eef2ba938b",
+    "sources/dev/workflows/maintain-specification-consistency.md": "13f0b8fe4e4306adc29f2fea9cfb87b4822275589c1c40e4387862ce8efda3db",
+    "sources/dev/workflows/r-package-development.md": "7a8506e7b8953b77bbe4d65f7d1295871ab49fd6ea43327ec3a9f0f22703644f",
+    "sources/dev/workflows/update-agentic-context.md": "327c8d687af8f5fe3d5ba3e0d18cd007e392088607a73e07f4e99153fb448d17"
+  }
+}

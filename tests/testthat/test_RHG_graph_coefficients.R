@@ -1,3 +1,14 @@
+test_that("graph-derived coefficients reject invalid drainage areas and lengths", {
+  expect_error(
+    RHG_graph_coefficients("Eastern United States", "not an area", "area"),
+    "must be a numeric vector", fixed = TRUE
+  )
+  expect_error(
+    RHG_graph_coefficients("Eastern United States", c(1, 10), "area"),
+    "Arguments are not of matching length", fixed = TRUE
+  )
+})
+
 test_that("drainageArea = 1, Area m and k", {
   expect_equal(RHG_graph_coefficients(region = "Eastern United States",
                           drainageArea = 1, dimensionType = "area")$m,

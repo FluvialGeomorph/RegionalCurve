@@ -126,6 +126,9 @@ Authenticate that upload with GitHub's short-lived OIDC identity; no stored
 Codecov upload token is required. The coverage job needs `id-token: write`.
 Keep third-party upload failures distinguishable from test failures and retain
 test logs when the job fails. oysteR is no longer a package dependency or test.
+Keep Codecov's project regression gate; add meaningful tests for uncovered
+accepted behavior rather than lowering its target to hide a failing comparison.
+Local covr and hosted Codecov percentages can differ; report each with its source.
 
 Dependency vulnerability review is a separate maintenance concern, not a claim
 established by passing tests. GitHub Dependabot supports GitHub Actions updates
@@ -149,11 +152,22 @@ docs/spec subtree with reproducibleai::build_spec_book("."). Check freshness
 with reproducibleai::check_spec_book(".", strict = TRUE) after source edits.
 The Specification book navbar entry points to spec/index.html. Local builds do
 not publish, upgrade existing agent instructions, or change scientific behavior.
-Generated docs remain ignored by Git. Publishing the locally reviewed site to
-the existing gh-pages branch is an explicit separate operation; removing the
-old build workflow does not remove the last published site or publish local edits.
-When publishing the prebuilt site, include an empty `.nojekyll` at its root so
-GitHub Pages serves the generated HTML and Markdown snapshots without Jekyll.
+Track the reviewed generated `docs/` tree, including `docs/spec/`, on `main`.
+Keep `docs/` excluded from R source builds through `.Rbuildignore` and preserve
+its exact bytes through `.gitattributes`, because the book hashes its output.
+Publishing is a deliberate commit/push of the prebuilt site; configure GitHub
+Pages to serve branch `main`, folder `/docs`. The retired `gh-pages` branch and
+pkgdown build/deployment workflow are not part of this workflow.
+Keep an empty tracked `docs/.nojekyll` so Pages serves generated HTML and source
+snapshots without applying Jekyll/Liquid. GitHub's Pages deployment run still
+appears in Actions; it serves the committed site without running R or Quarto.
+
+For a publishing increment: render README.md, build pkgdown, then build/check the
+specification book; review the resulting pages and Git diff, commit the sources
+and generated outputs, and push `main`. Verify the deployed package homepage and
+`/spec/` entry point. Use meaningful test and source changes for coverage review;
+generated documentation must not become package runtime data or an alternate
+specification owner. Never publish temporary previews or private source material.
 
 This repository and its book function independently of sibling checkouts/books.
 Cross-repository relationships remain labeled unbundled/unassessed reference
